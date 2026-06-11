@@ -1,0 +1,59 @@
+# Claude PR 自動審查（韌體專用、唯讀）
+#
+# 用法：複製到 .github/workflows/claude-pr-review.yml
+# 前置：repo Settings → Secrets → 新增 ANTHROPIC_API_KEY
+#
+# 設計原則：
+#   - 唯讀工具（Read/Grep/Glob + 受限 git/gh 指令），審查不需要寫入權限
+#   - 檢查項目明確列舉，並要求「不確定就不報」以壓低噪音
+#   - 只在韌體原始碼變動時觸發
+
+name: Claude PR Review
+
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - "src/**"
+      - "include/**"
+      - "drivers/**"
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write   # 留審查 comment 用
+      issues: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0     # 需要完整歷史才能 diff base branch
+
+      - uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          prompt: |
+            你是資深嵌入式韌體審查者。用 `git diff origin/${{ github.base_ref }}...HEAD`
+            取得這個 PR 的變更，只檢查以下類別：
+
+            1. ISR 安全：ISR 內呼叫非 reentrant 函式、malloc/printf、過長執行路徑
+            2. 共享狀態：ISR 與主迴圈共享的變數缺 volatile 或缺 critical section
+            3. 記憶體：stack 上的大型陣列、緩衝區溢位、未檢查的指標、越界索引
+            4. 整數陷阱：隱式型別轉換、signed/unsigned 比較、位移超界
+            5. 硬體互動：register read-modify-write 缺保護、輪詢缺 timeout
+            6. 資源洩漏：error path 上未釋放的 mutex / DMA channel / 外設
+
+            規則：
+            - 每個發現附 檔案:行號、嚴重度（blocker/major/minor）、信心（高/中/低）
+            - 信心「低」且嚴重度「minor」的不要報
+            - 風格問題不要報（formatter 已處理）
+            - 專案規範見 CLAUDE.md，以其為準
+            - 沒有發現就明確說「未發現上述類別的問題」，不要硬湊
+
+            完成後用 `gh pr comment` 把審查結果留言到 PR #${{ github.event.pull_request.number }}。
+          claude_args: |
+            --max-turns 20
+            --allowedTools "Read,Grep,Glob,Bash(git diff:*),Bash(git log:*),Bash(gh pr comment:*)"
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

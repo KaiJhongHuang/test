@@ -1,0 +1,69 @@
+# Claude build/test 失敗自動分診（唯讀、只留言）
+#
+# 用法：複製到 .github/workflows/，把 build job 換成你的實際建置步驟。
+# 前置：repo Settings → Secrets → 新增 ANTHROPIC_API_KEY
+#
+# 設計原則：
+#   - 只在失敗時觸發（if: failure()），成功的 build 不需要 AI
+#   - log 落地成檔案讓 Claude 自己讀，不塞進 prompt
+#   - 輸出固定格式：根因 → 證據 → 下一步；只留言，不自動修
+
+name: Firmware CI
+
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      # ───── 你的既有建置/測試步驟（確定性關卡，與 Claude 無關）─────
+      - name: Install toolchain
+        run: sudo apt-get update && sudo apt-get install -y gcc-arm-none-eabi
+
+      - name: Build & test
+        id: build
+        run: |
+          set -o pipefail
+          make all 2>&1 | tee build.log
+          make test 2>&1 | tee -a build.log
+
+      # ───── 失敗時才讓 Claude 分診 ─────
+      - name: Claude triage on failure
+        if: failure()
+        uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          prompt: |
+            這個 PR 的韌體 CI 建置/測試失敗了。請分診：
+
+            1. 讀 build.log（重點看最後 300 行）
+            2. 用 `git diff origin/${{ github.base_ref }}...HEAD` 看這個 PR 改了什麼
+               ——根因常在 diff 裡，log 只是症狀
+            3. 必要時讀相關原始碼確認
+
+            然後用 `gh pr comment` 在 PR #${{ github.event.pull_request.number }}
+            留一則分診留言，格式固定為：
+
+            ## CI 失敗分診（Claude 自動產生，僅供參考）
+            **最可能的根因**：<一句話>
+            **證據**：<引用 build.log 的具體行 + diff 中的相關變更>
+            **建議的下一步**：<具體可執行的動作，例如要看哪個檔案、跑什麼指令>
+            **信心**：高/中/低
+
+            規則：
+            - 如果證據不足以判斷，誠實寫「信心：低」並列出需要的額外資訊
+            - 不要修改任何程式碼，這個 job 只做分析
+          claude_args: |
+            --max-turns 15
+            --allowedTools "Read,Grep,Glob,Bash(git diff:*),Bash(git log:*),Bash(gh pr comment:*)"
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

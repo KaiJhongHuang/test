@@ -1,0 +1,59 @@
+# CLAUDE.md — 韌體專案範本
+#
+# 用法：複製到專案根目錄改名為 CLAUDE.md，把 <角括號> 內容換成實際值。
+# 原則：只寫「Claude 自己摸索不出來、或摸索成本很高」的資訊。
+# 保持簡短——這個檔案每次 session 都會載入。
+
+## 專案概觀
+
+<一句話描述：例如「BMS 電池管理系統韌體，目標 STM32G474，bare-metal + 狀態機架構」>
+
+## 硬體限制（重要）
+
+- MCU: <型號>，Flash <大小>，RAM <大小>
+- Binary size 上限：<N> KB（CI 會擋）
+- Stack 大小：<N> KB（在 <linker script 路徑> 定義）
+- 無 MMU、無作業系統（或：RTOS = <FreeRTOS vX.Y>）
+
+## 常用指令
+
+```bash
+make all                 # 完整建置（toolchain: arm-none-eabi-gcc <版本>）
+make test                # host 端單元測試（在 Linux 上跑，不需硬體）
+make flash               # 透過 openocd 燒錄（需接板子）
+make size                # 檢查 binary size
+./scripts/hil-smoke.sh   # 硬體在環冒煙測試（需接板子，CI 的 HIL runner 會跑）
+```
+
+驗證修改時：優先跑 `make test`（快、不需硬體）。
+HIL 測試只在本機接了板子或明確被要求時才跑。
+
+## 程式碼規範（review 與寫 code 都要遵守）
+
+- ISR 內禁止：malloc/free、printf、阻塞呼叫、超過 <N> µs 的執行路徑
+- ISR 與主迴圈共享的變數：必須 volatile，多位元組存取必須包 critical section
+  （用 `ENTER_CRITICAL()` / `EXIT_CRITICAL()`，定義在 src/common/critical.h）
+- 禁用動態記憶體配置（初始化階段除外）
+- 所有對外設 register 的 read-modify-write 必須用 src/hal/ 提供的原子巨集
+- 輪詢硬體狀態一律要有 timeout
+- 錯誤碼用 err_t（src/common/err.h），不用 magic number
+
+## 不可修改的區域
+
+- third_party/        — 第三方程式碼，只能透過 patch 目錄修改
+- src/generated/      — 由 <工具> 自動生成，改 .ioc/.yaml 來源後重新生成
+- bootloader/         — 已量產鎖定，任何修改需要另開 RFC
+
+## Debug 紀律
+
+- 被要求 debug 時，依 docs/claude-firmware-playbook/02-debugging-workflow.md
+  的六步流程：先蒐證與假設，未經確認根因前不要動正式 code
+- 假設要附「支持/反對證據」與「最便宜的驗證實驗」
+- debug instrumentation 一律加註 // DEBUG-<bug-id>
+- 修復前先寫會失敗的測試；修復後 grep 全專案找同模式問題
+
+## 其他
+
+- commit message 格式：<conventional commits / 團隊格式>
+- 測試框架：<Unity / CppUTest / GoogleTest>，測試放 test/，鏡像 src/ 結構
+- 靜態分析：clang-tidy 設定在 .clang-tidy，CI 會跑 cppcheck --addon=misra

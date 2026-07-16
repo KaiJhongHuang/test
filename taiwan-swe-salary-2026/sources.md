@@ -66,6 +66,33 @@
 - [104 — 通信網路業上市櫃平均薪資排行榜](https://www.104.com.tw/company/salary/industry/?cat=13)
 - [UpToGo — 智邦工程師年薪：薪資結構、職等與分紅解析](https://uptogo.com.tw/%E8%81%B7%E5%A0%B4/%E6%99%BA%E9%82%A6%E5%B7%A5%E7%A8%8B%E5%B8%AB%E5%B9%B4%E8%96%AA%EF%BC%9F/)
 
+## MOXA 專題（`moxa-talent-and-salary.md`）
+
+- [levels.fyi — Moxa Software Engineer（台灣，2026-04 更新）](https://www.levels.fyi/companies/moxa/salaries/software-engineer/locations/taiwan)
+- [levels.fyi — Ubiquiti 軟體工程師薪資](https://www.levels.fyi/zh-tw/companies/ubiquiti/salaries/software-engineer)
+- [levels.fyi — Ubiquiti Network Engineer](https://www.levels.fyi/zh-tw/companies/ubiquiti/salaries/software-engineer/title/networking-engineer)
+- [jecho.me — MOXA 2026 薪資行情分析](https://jecho.me/blog/moxa-salary-2026)
+- [比薪水 — 四零四科技薪水情報](https://salary.tw/c/ntQL)
+- [比薪水 — 優比快 (Ubiquiti) 薪水情報](https://salary.tw/c/nsQi/ptt)
+- [GoodJob — 四零四科技薪水&加班狀況](https://www.goodjob.life/companies/%E5%9B%9B%E9%9B%B6%E5%9B%9B%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/salary-work-times)
+- [面試趣 — 四零四科技面試心得](https://interview.tw/c/ntQL)
+- [PTT Tech_Job — Moxa 四零四徵才：年薪百萬起、可破兩百（2020，官方徵才薪資表）](https://www.ptt.cc/bbs/Tech_Job/M.1595508155.A.353.html)
+- [Facebook DevOps Taiwan — 四零四 DevOps 年薪最高 180 萬](https://www.facebook.com/groups/DevOpsTaiwan/posts/3116422155111476/)
+- [Dcard — MOXA 不再是間爽爽公司（2024–25 福利縮水討論）](https://www.dcard.tw/f/tech_job/p/259907160)
+- [Dcard — MOXA 不再是那屬於員工的公司](https://www.dcard.tw/f/tech_job/p/260028305)
+- [Dcard — Offer 請益（台積/MOXA/趨勢/台達）](https://www.dcard.tw/f/tech_job/p/239827398)
+- [Dcard — Offer 請益及面試心得（緯穎/Moxa/晶睿）](https://www.dcard.tw/f/tech_job/p/239878460)
+- [Dcard — Offer 請益（緯穎/多方/MOXA）](https://www.dcard.tw/f/tech_job/p/257474816)
+- [Dcard — 暑期實習 offer 請益（研華/Moxa）](https://www.dcard.tw/f/tech_job/p/255606839)
+- [PTT Tech_Job — 請益（廣達/Garmin/Moxa）](https://www.ptt.cc/bbs/Tech_Job/M.1561727135.A.E27.html)
+- [PTT Soft_Job — offer 請益（四零四/Garmin）](https://pttcareer.com/soft_job/M.1585311515.A.919.html)
+- [PTT Tech_Job — 外商優比快工作詢問](https://www.ptt.cc/bbs/Tech_Job/M.1647344337.A.F51.html)
+- [PTT Soft_Job — Ubiquiti (UI/UBNT) 軟體工程師請益](https://pttcareer.com/soft_job/M.1571975452.A.0E1.html)
+- [Medium (Life at UI Taiwan) — Ubiquiti 面試流程大公開](https://medium.com/life-at-ui-taiwan/%E6%83%B3%E5%8A%A0%E5%85%A5%E5%85%A8%E7%90%83%E7%AC%AC%E4%B8%89%E5%A4%A7%E7%B6%B2%E9%80%9A%E5%85%AC%E5%8F%B8-ubiquiti-%E5%97%8E-ubiquiti-%E9%9D%A2%E8%A9%A6%E6%B5%81%E7%A8%8B%E5%A4%A7%E5%85%AC%E9%96%8B-5e9c70c2e56e)
+- [1111 — 優比快 Ubiquiti PM 面試分享（保 14 個月、前職 +20%）](https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=FANS&id=347643)
+- [Dcard — 想詢問 Ubiquiti 風氣](https://www.dcard.tw/f/tech_job/p/256316281)
+- 你提供的分享表中 MOXA×3、Ubiquiti×3 筆實測資料點（`data/2021-tech-salary-sharing.csv` 第 152、155、363、385、422、450 列）
+
 ## 個人分享（社群）
 
 - [Threads — 聯發科三年薪資變化（E7 前三年約 2X0 萬）](https://www.threads.com/@career.honesttree/post/DEh3E9wy4t-?hl=zh-tw)

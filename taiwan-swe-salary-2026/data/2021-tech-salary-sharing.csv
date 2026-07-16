@@ -1,0 +1,554 @@
+點此分享薪水,Timestamp,公司,地點,時間,職稱,底薪,股票總價值以及 Vesting Schedule,簽約金,年度獎金,級別,總年資,其他 (找工作心得、公司福利、搬家費等等)
+,10/20/2021 22:11:06,台灣新創,台灣台北,2020 年 6 月,Android 工程師,1.2m TWD,無,無,一個月,無,五年,
+,10/20/2021 22:30:35,Pickupp,台灣台北 (港商),2021 年初,Full Stack 工程師,1.35 million TWD / year,,,0.5 ~ 1 個月,,4 年,最近找工作拿到的一個 Offer
+,10/20/2021 22:37:21,Indeed,日本東京,2020 年底,Senior Software Engineer,13.8 million yen / year,"11 million yen for 4 years with 1 year cliff, vested quarterly",2.45 million yen,"10%, quarterly evaluation",,6 年,"可以 remote work, 100 hours Japanese class"
+,10/20/2021 23:03:52,UDN,台北汐止,2017 年 10 月,前端工程師,45.6 萬 TWD,無,無,無,無,0,這是我第一份工作的薪水，給大家笑一下哈哈哈 不過那邊的同人有強者，適合新人XD
+,10/20/2021 23:09:05,Google,NYC,2021 年初,SWE,220k USD,1.2M USD 平均分成四年給,0k USD,20% 底薪,L6,YOE 6 years after Ph.D.,
+,10/20/2021 23:11:44,趨勢科技,台北,2021/03,R&D,102 萬 NTD,14 萬 NTD 平均分成四年給,0,4% 底薪,Senior,,加薪速度緩慢
+,10/20/2021 23:14:41,PayTM Labs,Toronto,2019 年 4 月,Machine Learning Engineer,125k CAD,今年要 IPO 了終於開始給了，但只限待兩年以上的員工,當然沒有,想太多,我也不知道，只有 Manager title 會不一樣,2 年,印度來的公司，Compensation 只有會被政府扣掉 1/3 的薪水跟一堆放在辦公室會養胖你的食物。Data 很多，適合待一年戀 Big Data 技能幫助之後跳槽，同事很多之後都去了大公司。
+,10/20/2021 23:20:37,Facebook,灣區,2020/11,軟體工程師,200k USD,700k USD 平均分成四年給,100k USD,15% 底薪,Senior (E5),7,據說是當時灣區 E5 的頂包，西雅圖的話股票最多給到 650k，其他一樣，Offer 保留一年。
+,10/20/2021 23:23:25,Robinhood,灣區,2020/11,軟體工程師,230k USD,775k USD 平均分成四年給,115k USD 分成兩年給,無,Senior (L3),7,當時一股 $15.5 估值 $11.7B，沒有 refresh，如果去的話現在股票總價值是兩百萬美金 lol
+,10/20/2021 23:36:32,Facebook,Seattle,2016/7 -> now,軟體工程師,今年 184k USD (同 level 每年自動加 3~5 % 的樣子),"今年 140k USD
+- 股票每年都會 refresh，refresh 的當下決定張數，然後分 4 年 16 次給
+- 目前 refresh 過: 100k (initial), 24k (E3), 78k (E4), 70k (E4), 82k (E4), 112k (E5)",,"底薪 x 級別 x 個人表現 x 公司表現 (每半年一次)
+- 級別： 0.1 (E3 & E4), 0.15 (E5)
+- 個人表現： 0 (MS), 0.8 (MM), 1 (MA), 1.25 (EE), 2 (GE), 3 (RE)
+- 公司表現：最近在 0.8 ~ 1.1 左右",E3 -> E5,,哩哩摳摳亂七八糟的福利很多，聽說補助做兩次變性手術(?) lol
+,10/20/2021 23:40:04,Apple,桃園,2018/10 -> now,硬體工程師,180萬 TWD,87k USD,,15萬 TWD,ICT3,,
+,10/20/2021 23:44:29,台灣博弈業,台北 (滿三個月即可全遠端),2021/5 -> now,前端工程師,115 萬 TWD,0,,少到可以忽略不計,senior (3year),,當初看上公司的「滿三個月即可全遠端」這一點進這家公司，畢竟在台灣全遠端的公司不多。平均一天工作 5 小時即可，平常會拿剩下的時間鑽研前端的技術，不讓自己脫離業界太遠，工作強度篇輕鬆。
+,10/20/2021 23:45:53,Microsoft,Taipei,2021/5,Senior SDE,2.7M TWD,60K USD 平均分成四年給,無,10 ~ 20% (最高 30%),63 or 64,12年,原始 offer，每年還有 refresh 的樣子
+,10/20/2021 23:53:50,LINE Taiwan,Taipei,2021 年 5 月,Server-Side Developer,960k TWD,0,0,15% 底薪 (above average performance),New grad,,從 900k 談到 960k，本來期待蠻高的，收到 Offer 有點失望
+,10/20/2021 23:56:11,Gogolook (做 whoscall 的公司),Taipei,2021 年 6 月,Senior Brand Designer,58k TWD * 14 個月 (一開始說漏嘴說是要找年薪 90 萬新台幣),,,生日金 500、娛樂費 900 得和同事一起用,,6+,最近得到的一個 offer
+,10/21/2021 6:02:50,Shogun (C Round),Remote from Taiwan,2021/05,Software Engineer,90k~100k USD,有 Shares,,,,5y,"- 全 Remote，待在低消費國家會過得還不錯，薪水不會降
+- 有一些有得沒的補助
+- 每年全公司的人會 gathering 一次，上次是加拿大 (其實就認真玩就對了)
+- 美國的員工以外好像都是算日薪，所以談 package 時記得把假日算進去"
+,10/21/2021 9:25:58,Godaddy,BayArea,2021 年 9 月,SDE II,130K USD,"52K USD, 30% 30% 20% 20%",5000,15%,SDE II,New Grad (在台 3yr）,搬家費 5K。感覺包很小
+,10/21/2021 9:55:29,ASUS AICS,關渡,2021/10/20,SDE II,144W TWD,,,36W TWD,大概是 6 吧? (新進是5),5,荒鄉僻壤 上班要一個小時
+,10/21/2021 10:05:49,星展銀行,台北,2021,Application Developer,1M TWD,,,,Associate,3,
+,10/21/2021 16:53:12,Amazon,Seattle,2019 年 9 月,SDE I,120k USD,"50 RSU (疫情前) 5%, 15%, 40%, 40%",70k USD,gg,L4,,
+,10/21/2021 16:58:15,Credit Karma,San Francisco Bay Area,2021 年 7 月,軟體工程師,254k USD,"initial grant：非新offer. 浮動數字. 大約500k USD?
+annual refresher: 今年五月 168k USD
+平均分成四年給. 1 year cliff",未知. 大約20k,沒有獎金,Senior Software Engineer II,,非新offer. 現有數字. 所有加州Senior Software Engineer II 都一樣底薪跟股票.
+,10/21/2021 17:09:31,Gamesofa,台灣台北,2020 年 4 月,PHP 軟體工程師,576k TWD,,,"135k TWD
+專案獎金：約60k ~ 100k TWD",,快兩年,就是這麼窮 :sweat_smile:
+,10/21/2021 17:11:33,華為,松山湖,2020 年 9 月,技術專家(硬體相關),600k RMB,非大陸籍只能拿虛擬股(TUP): 100k 股,200k RMB (分兩年四次給),450k RMB,19級,6年,"TUP只有享受未來4年的配息, 2021一股配1.86 RMB, 過去3年都有2 RMB以上, 制裁後預期後面會越來越少, 每年有refresh, 績效中等以上都會比一開始多, 另外有給2套機來回機票, 5天路程假, 拿到股票後, 要簽署自動放棄所有特休假的聲明書XD(身為股東, 怎麼可以放假....), 所以一般都是拿每個月末周末加班的的調休來休假. 另外, 華為很不鼓勵休假: 年度獎金跟配息都要x去年的考勤係數, 多休一天非調休的假, 都會扣係數(假設應上班天數250天, 請一天假就扣1/250的獎金+股息)"
+,10/21/2021 17:12:34,Silicon Valley Startup (Series D),新加坡,2021 年 5 月,Software Engineer,80k SGD,160k USD (目前估值， 4 years vesting),SGD 7500,0,Fresh Grad,,由於公司人太少，太容易泄露身份，所以就不放公司名了 :P。 本來沒有要接受offer，所以談offer時根本忘了談薪水，現在看了矽谷的range之後有點小後悔 哈哈。
+,10/21/2021 17:13:33,Indivio,Redwood City (灣區),2020年 3月,Software Engineer,42k USD,45000 shares 沒寫價錢  不過公司應該也上不了市,0,0,Fresh Grad,,"在灣區開這種薪水
+還不給遠端工作
+真的是把人當乞丐"
+,10/21/2021 17:16:52,美國某中型電視公司,Seattle,2019 年 11 月,軟體工程師,123k,"ISO 11160 shares, 25%, 25%, 25%, 25%",5k,季分紅獎金 2到3k不等,SDE 1,,在台灣有工作經驗 沒在美國唸過書 我是新移民 第一份工作有這薪水已經很感恩，最近公司IPO option可以變現了 希望股價to the moon~
+,10/21/2021 17:18:13,Socket Telecom,Missouri,2020 年 8 月,Computer Programmer II,40k USD,0,0,0,Junior,,"鄉下地方的小公司
+雖然薪水也是被同類型職缺輾壓
+不過這個地方租一間房子只要$750/month
+好歹餓不死"
+,10/21/2021 17:19:09,美國新創 (C輪),WFH (Base:台灣),2021 年 2 月,Senior engineer (electronic packaging),2.7M NTD,"10000 股 (分4年給, 1年cliff)",0,10%,,6.5年,"談offer時公司還在B輪, HR說股票大概值70kUSD, 但已經開始在跑C輪募資, 最近結束C輪, Funding變為原本3倍來到~220M, 估值還未透露"
+,10/21/2021 17:19:53,Antra,"Virginia for training, then everywhere in the US",2020 年 2 月,React Developer,70k,0,0,0,entry level,,"Training then placement 
+如果要轉專業的話挑這種入門應該滿容易的
+offer基本上都是當天或隔天就有了
+不用無止盡的被拒絕
+壞處是要當一年的派遣仔到處打工"
+,10/21/2021 17:20:43,Apolis,"Seattle for training, then everywhere in the US",2020 年 2 月,Android Developer,55k USD,0,0,0,Entry level,,"跟前一個一樣
+去他們總部訓練一下之後當一年外派打工仔"
+,10/21/2021 17:21:42,路易斯安那州立大學分校,路易斯安那,2020 年 4 月,助理教授,123k USD,,,"大班加給+暑期教課30k USD左右
+搬家費：3k USD",,,希望學術圈的工作大家也有興趣看
+,10/21/2021 17:23:03,台積電,新竹,2015年9月,製程工程師,$44800 TWD/月,無,,"看考績和公司營運和部門表現
+2015~2018年 考績: I=0~12, S-=~14, S-=~16, S+=~18, O=20~24 *月薪
+年終獎金: 二個月",31,,"每年調薪3~4%
+應該沒人對這種公開資訊有興趣就是了XD
+歡迎現職的分享現況~"
+,10/21/2021 17:23:44,美商Garmin,新北,2021/06,二級工程師,110萬台幣（年終約18月以上）,可認購美股八折價,,,,,"宿舍：新人提供免費宿舍
+餐補：加班提供二餐，不包含在本薪
+加班費：自由申報，在家工作也可
+每年調薪，台灣辦公室負責亞太區產品設計以及全世界生產基地，穿戴式智慧手錶龍頭之一"
+,10/21/2021 17:24:24,silicon valley startup,remote from North Carolina,2021 年 03 月,SDET,160k USD,"$60k 4 yrs, 1 yr cliff",,$10k,Mid-Sr,,"free insurance for whole family, unlimited pto, conferences, remote office setup, free doordash lunches. B-round, maybe 3-5 yrs till ipo"
+,10/21/2021 17:24:56,Google,Dublin Ireland,2021 年 5 月,SRE,66k EUR,70k USD 平均分成四年給,無,15% 底薪,L3,,
+,10/21/2021 17:25:38,NZXT,台灣新北板橋,2021 年 5 月,Software Engineer,150 萬台幣，除以 12 作為月薪,無,無,無,mid-level,,前陣子拿到的 offer，台灣主要是測試團隊，其他職位的 RD 極少，特休居然比照勞基法:smiling_face_with_tear:
+,10/21/2021 17:26:12,Microsoft,Taipei,2021/5,Sr. Software Engineer,2.5M TWD,140K TWD 25% x 4,無,15% (最高30%),,10+,reject offer 當下 HR 問我想要多少 感覺還可以談更高
+,10/21/2021 17:27:01,Grab,Singapore,2021/3,Lead Software Engineer,"SGD 156,000 (SGD 13,000 per month x 12 months)","24,982/Annual worth RSUs",無,20% of your annual base salary,,6+,"算是面的很不錯，engineering director 也很喜歡我，但因為薪水沒辦法再往上達期待就拒絕了（那個 team 也暫時沒 Principal 缺）
+試用期：6 months"
+,10/21/2021 17:27:36,Rivian,Vancouver,2021/7,Senior Software Engineer,"$126,000 CAD","$144,000 USD 25% x 4",無,無,,5+,"面試感覺還挺好的 感覺很人性化
+system design round他們拿Tesla網站問問題我覺得滿好笑的
+各大新聞都說Rivian要IPO了 坐等看看是不是真的lol
+試用期：3 months"
+,10/21/2021 17:28:30,Roku,新竹,2021/7,Sr. Software Engineer,"2.9M TWD
+Total Package: 3.4M TWD (Roku 股票可自選 total package 的 9%-20%，以15%為例)",0.5M TWD 25% x 4,無,無,,10+,"1. 比較佛心的是如果當年度股價跌太多，他會補錢給你補到 total package 的數字
+2. 偏 linux 系統層軟體，韌體我定義是 ic design house 那種
+3. 台灣團隊剛成立只有20多人，應該會繼續擴編，因為在竹北所以最後放棄offer，但 recruiter 很專業，幫她推一下，職缺在這：
+<https://www.linkedin.com/jobs/view/2615587938>
+4. 面試七關全英文：用 HackRank，OA 3題 1hr，phone screen，onsite 5關，幾乎每關都有 coding，大概 LeetCode Medium 不到 Hard"
+,10/21/2021 17:29:13,Amazon,Bay Area,2021 年 8 月,SDE I,138k USD,"RSU 104k USD 5%, 15%, 40%, 40%",第一年32k USD，第二年27k USD,,L4,,
+,10/21/2021 17:29:46,Facebook,Bay Area,2021 年 8 月,SDE,177k USD,400k RSU / 4 years,75k,,E4,,
+,10/21/2021 18:24:54,Stripe,Seattle,2021 年 6 月,軟體工程師,192.5k USD,每年 146.5k USD,50k USD,底薪 10%,L2,7+,"很遺憾沒拿到 Senior 的 Offer，不過這是我看過 Stripe L2 給最高的，第一年有 192.5k * 1.1 + 146.5k + 50k = 408.25k
+當時一股為 $40.12
+不過 Stripe 每年給的股票價值是固定的，所以上漲的幅度有限，他們說會有 impact equity 來獎勵績效表現好的員工，所以很拼的話回報感覺還是不錯的"
+,10/21/2021 19:55:38,Varicent,Toronto,2021,QA ( Junior),"65,000CAD",0,0,,,剛入行1個月,
+,10/21/2021 20:10:28,Culture Amp,"Melbourne, Australia",2021/06,Data Engineer,92K AUD + Superannuation 10%,少量options,0,0,,2+,澳洲唸書，畢業後留下來工作，需要公司擔保工作簽，所以沒有特別談薪水
+,10/21/2021 21:51:00,C3.ai,BayArea (Redmond),2021 年 9 月,New Grad,139K USD,3200 units (20% 20% 20% 20% 20%),25K,15%,,"美國 0 年, 台灣 3 年",是做 MLSys on Kubernetes 的 team，感覺技術線蠻新的。TC 大約 196K ，這是 Compete 後的包。
+,10/21/2021 21:56:45,VMware,Palo Alto,2021年 10 月,MTS 2,139K USD,125K USD (25% 25% 25% 25%),35000,12%,,New Grad,VMware Propel Program
+,10/22/2021 2:21:24,Unity,China,2021,Ads Technical Engineer,500k RMB,205k USD/4yrs,0,10%,,,
+,10/23/2021 3:30:01,台灣某網路媒體,台北,2021,資深工程師,840000 TWD,,,,,3,
+,10/25/2021 1:20:11,美光,桃園,2021年10月25日,軟體工程師,952k TWD ,,,171k TWD,E2,一個月,"1. 擴廠找人，面試難度不難
+2. 公司福利跟我前公司相比，好很多
+3. 隸屬於Global team有隱藏福利"
+,10/25/2021 1:23:30,穩懋半導體,桃園,2021年10月25日,程式設計師,636k TWD,,,185k TWD,高級工程師,2-3年,"1. 典型台企
+2. 員工福利很一般
+3. 若受到主管提拔，考績前面，光績效可以額外再領至少4個月的獎金
+4. 季獎金的門檻沒有一套預估模式"
+,10/25/2021 7:01:44,台灣Computer Vision新創,台北,2018-2021,FAE,"NTD 648,000/12月",n/a,n/a,底薪2個月,n/a,3,"完全沒有window的彈性上下班
+無限work from home只要你想要都可以
+無限天數年假（從上班第一天就有資格了）
+健身房補助 NTD 1,200/月
+學習補助 NTD 1,000/月 （學什麼都行，我學了吉他XD，但尾牙表演回饋一下）
+加班會提供晚餐 NTD 150價值 
+但第一年起薪 40,000*14 
+第二年才加到50,000/月
+第三年只調薪4%"
+,10/27/2021 8:18:19,矽谷 B2B 新創台灣辦公室,台北內湖,2018-2021,Software Engineer,98k * 12 TWD,10000 股 ,,98k *2 TWD,,New Grad 至今 3 年,"New Grad 面試大概兩三題 LeetCode Medium 等級
+"
+,10/27/2021 13:21:59,Tesla,Palo Alto,2020,Senior Software Engineer,185k,700k (4 year vesting),0,Depends,P3,6,"Tesla Shop 30%off
+Free FSD when you buy a Tesla"
+,10/27/2021 16:09:48,Apple,Bay Area,2018 -> now,Hardware Engineer,185k USD,500k USD,,25k USD,,3,
+,10/30/2021 8:32:56,Sholater Technology,台灣台北,20211030,Programmer II,780k TWD,,,,,3,
+,10/30/2021 21:59:22,KKbox集團旗下子公司,台北,2021,Frontend Engineer,950k,,,視當年營運而定，通常不超過一個月,Junior,2.5,"集團內有很多BU, 據說不同BU薪水會有差異
+我這份Junior的薪資在其他BU可能要Senior才拿得到 "
+,11/1/2021 6:58:52,通讯设备公司,马来西亚,2021-09,Software Engineer ,38k MYR,0 (只给拥有一定年资的员工),0,12.50%, Fresh graduate,0,公司福利只有健保 看了别的国家 马来西亚薪资在30k-55k MYR 确实少的可怜 也幸亏马来西亚生活费不高
+,11/1/2021 7:27:40,陸資新創,新竹,2018,硬體工程師,2M TWD/year,"未上市股票, 以目前高估值算, 價值大約75萬, 每年都給一筆, 分三年實現",0,30W TWD,Senior,5,"陸資很多逃漏稅手段, 薪水雖然小輸大廠, 但很多老人願意待在那原因就是40%稅可以直接省掉. 缺點就沒事可能被檢察官找上門. 每次都會吹一下上市後, 科創版估值變十倍, 膨風股票價值. 沒錢發, 請你用夢的"
+,11/1/2021 16:12:26,Google,Bay Area,2022 Feb Start,Software Engineer,134K,120K,30K,底薪 15%,L3,0,比今年new grad的薪水高一點
+,11/1/2021 16:24:07,Meta(Facebook),Bay Area,2022,Software Engineer,129K USD,160K USD 每年25% 分四年 每季vest,50K USD,10% 底薪,E3,0,今年畢業生的標準包
+,11/1/2021 16:29:50,台灣網路廣告公司（新創）,台北,2020,Junior Software Engineer,55k * 12 TWD,,,聽說一個月,剛畢業的學生,0,哈哈哈
+,11/1/2021 16:36:56,Amazon,Bay Area,2022,Software Engineer,138K USD,"104K USD 5%, 15%, 40%, 40% ","第一年32K USD, 第二年27K USD",0,L4,0,股票第一年等於沒有 lol
+,11/1/2021 17:29:24,中佑集團-菲律賓事業群,菲律賓,2021/11/2,物聯網開發工程師,75000 TWD,N/A,N/A,"200,000 TWD",Senior engineer,1200000,福利還算不錯
+,11/1/2021 18:44:56,威進國際,台北市,2021,工程師,45000（NT)*14,,,,,,
+,11/1/2021 20:04:09,Lime Ｍicromobility,台灣 remote,since 2021/07,Engineer Project Manager,50K USD/year,Not mentioned,10% based on annual package,Not mentioned,,"2009/10~ (12years already...), but in difference industries","Lime在台灣沒有辦公室/團隊, 我的聘僱是掛在第三方agent下, 可能是因為這樣, 福利什麼的幾乎沒有, 但就是時間很彈性, 很多自己的時間..."
+,11/3/2021 11:36:10,Nvidia,Bay Area,2021 年 10 月,Software Tools Infrastructure Architect,174K USD,"190K USD (25%, 25%, 25%, 25%)",25K,None,New Grad,台灣 3 年,今年 New Grad 收到最大包
+,11/3/2021 15:28:45,Amazon,Bay Area,2020,Data Scientist,126k USD,100k USD 分四年給,第一年 42k USD；第二年 38k USD,0,L4,2,
+,11/3/2021 15:31:36,美國新創,台灣遠端工作,2022,Senior Data Scientist,425萬台幣/年,0,0,0,,4,"因為公司很容易被認出來，請原諒我不列出公司名 >""< 是個可以在台灣遠端、而且不用日夜顛倒跟著美國時區的工作，年薪425萬台幣很滿足了，已接offer!"
+,11/3/2021 15:33:23,Extra,台灣遠端工作,2022,Senior Data Scientist,150k USD,20k USD (公司尚未上市),0,0,,4,用 consultant 的名義在台灣遠端工作
+,11/3/2021 16:10:19,矽谷Saas公司,Remote/Bay Area,2021,Staff Software Engineer,260k,~300k per year (refresher),N/A (not a new offer),25% (target) * company multiplier (up to 1.5) * individual multiplier (up to 1.5),Staff,9,
+,11/3/2021 23:38:04,foodpanda,新加坡,2019 年 7 月,Senior Frontend Engineer,12000 SGD,"分 4 年的價值 10,000 EUR/year 的股票
+意思說價格越高你的股數越低XD",無,,IC1 - IC3,4 年,"一路從 4500 SGD 加上來
+股票是 IC3 限定
+每星期四有 20 SGD 的送餐金補助，有 500 + 500 SGD 分上下半年任你用的補貼
+當初給我 1000 SGD 來 relocate，現在應該會更高了"
+,11/3/2021 23:44:38,foodpanda,新加坡,2019 年 7 月,Senior Frontend Engineer,120k SGD,"分 4 年的價值 10,000 EUR/year 的股票
+意思說價格越高你的股數越低XD",無,無，不過 IC2 會有,IC1 - IC3,4 年,"抱歉前一篇的薪水少打一個 0 😅 麻煩 Kenji 可以幫忙刪除嗎 感謝！
+一路從 4500 SGD 加上來
+股票是 IC3 限定
+每星期四有 20 SGD 的送餐金補助，有 500 + 500 SGD 分上下半年任你用的補貼
+當初給我 1000 SGD 來 relocate，現在應該會更高了"
+,11/5/2021 7:53:44,AG-Intech,(完全在台遠距工作)總公司在菲律賓,2020/9~現在,senior java developer,170萬台幣 (月薪3800美金 1:30算，保13個月+年終2個月=15個月),0,0,看績效給1~3個月,,快6年,證據→ https://docs.google.com/spreadsheets/d/12Zb21RSgnzbSFRa5R9UttHFVIpRRjyAZui9QxF-iAGY/edit#gid=395319965
+,11/5/2021 12:25:18,FLAG 之一,SF Bay Area,2021,Product Designer,145k USD,180k (25% 25% 25% 25%),,10%,,,unlimited paid time off
+,11/5/2021 16:54:04,Roblox,San Mateo (Bay area),2019/07,Senior Software Engineer,222.6k USD,40k ISO ($3.4) + 4.6k ISO ($5.2) + $81k RSU + $166k RSU,0,0,IC3,3.5,"Unlimited PTO, great WLB, half-year performance review, etc."
+,11/7/2021 0:13:02,Amazon,Palo Alto,2021,Software Engineer,180k USD,"82 share RSU ~= 289k,  5% /15% /35% /45% vest in 4 years ","First year: 145k , Second year: 110k",?,SDE II,2.5y,Great WLB. No free food. May Complete WFH in the future. Generous WFH Reimbursement.
+,11/7/2021 19:28:16,台灣加密貨幣新創,信義區,2019年底 -> now,後端工程師,1.8M TWD/year,0,0,0,,4,
+,11/9/2021 6:28:36,台灣博弈,台中,2019/11,Sr. Backend Engineer,868881 NTD,,,0.5 ~ 1 個月薪 + 三節禮金各3k,,,福利就是春酒比較敢撒幣，但是抽中的不會輪到你...
+,11/9/2021 19:20:07,香港商聲吶天空(原oneplus 港商一加),台北南港,2021,Sr.Eng,120k*13 TWD,0,0,100萬TWD,,10,
+,11/10/2021 20:20:55,Appier,台北信義區,2021,Senior Backend Engineer,2M TWD,,,300K TWD,,3,"- 面試過程繁瑣但難度不高，大部分都在聊過去經驗、問問題。
+- 有可能會考白板演算法 (看部門)。
+- 部分關卡需要英文面試。
+- CTO 技術實力深厚，聊起來十分愉快。
+- 沒有接受 Offer，不確定福利狀況。"
+,11/10/2021 20:26:05,Ubiquiti,台北信義區,2021,Senior Backend Engineer,2.3M TWD,,300K TWD,unknown,,3,"- 第一關前有回家作業。難度普通，但內容紮實有鑑別度。
+- 技術面試難度偏簡單。問過去用過的 AWS 服務、DB、Redis等的 practices，然後一堆 Linux 基本常識的快問快答。
+"
+,11/10/2021 20:33:16,Ubiquiti,台北信義區,2021,Senior Backend Engineer,2.3M TWD,,300K TWD,unknown,,3,"對不起，我上一篇還沒有打完就按到送出，請幫我刪除謝謝 ><""
+
+- 第一關前有回家作業。難度普通，但內容紮實有鑑別度。
+- 技術面試難度偏簡單。問過去用過的 AWS 服務、DB、Redis等的 practices，然後一堆 Linux 跟 Web Backend 的基本常識快問快答。
+- 部分關卡需要英文面試。
+- 調薪很大方，年調至少 5-6 %。
+- 公司目前想轉型走 Cloud SaaS，但文化跟思維還沒到位。
+- 沒有接受 Offer，不確定福利狀況。
+"
+,11/11/2021 6:44:37,台北人力派遣公司,台北信義區,2021.11.11,後端工程師,62W TWD/year,台灣的人派公司怎可能分紅,無,2個月全薪,,5,至少是準時上下班，但台灣做軟體的本土公司薪資實在不高
+,11/11/2021 6:58:47,假新創公司,中壢,2021,java developer,35k *13 TWD,,,1 month,junior,4,"幾乎天天加班,老闆超過50歲,對外稱是新創(立)的公司,經常對員工畫大餅,但工作內容卻是無止盡的接標案,跟多數中小型軟體公司一樣,加班大多是沒加班費,而且還會被老闆情緒勒索,灌輸公司大家像是家人,要互相幫忙(免費加班趕工),但要參加尾牙還要部分自費"
+,11/12/2021 5:45:17,和信醫院,台灣/台北市北投區,2019 -> now,資訊工程師,540000 TWD,0,0,1-2個月 + 績效獎金,,3,每半年依據績效表現每月加薪(0-9000 TWD 不等)，有免費午餐，員工減免看診費，COVID-19 疫苗施打順序早，主管技術強，工作氣氛愉快。面試考簡單邏輯不用刷 leetcode 。
+,11/13/2021 9:43:49,Facebook ,NYC ,2021/08,Software Engineer,177k USD,395k and 25/25/25/25,75k,10% base salary ,E4,4,
+,11/13/2021 10:45:35,大x公司,Taipei,2019,程式設計師,0.47M TWD,0,0,1-2個月底薪,,3,0
+,11/14/2021 2:45:34,ASUS AICS,台灣台北,2021,Backend Engineer,1.7M NTD,0,0,0,L5 (碩畢）,0,福利給的很好，錢很多，以新鮮人來說在台灣真的很高了。
+,11/16/2021 8:00:44,SAP,Twin cities (US),2021/11,Sr dev,135k USD,10 RSU vested in 3 yrs,,15% 底薪,T3-L3,5,"PTO - 28 days/year, 可以自己選擇要在家工作還是去公司"
+,11/17/2021 21:47:54,Microsoft ,Seattle  ,2021/09,Senior SDE,180k USD,250K USD,60K USD,10-15%,Senior ,5,
+,11/19/2021 9:13:08,石頭冰（往上對就知道）,台灣台北,2020,Engineer (沒分職務內容),1.8M NTD,0,0,0.5M NTD,L5,4,"不確定前面那位新人知不知道有個變動薪機制，實際上是有機會沒拿滿的（not me，但我知道有新人其實從沒拿過口頭 promise 的），建議多瞭解一下制度，細節就不說了，會談薪的大概能拿到好的 offer 這點是肯定的，整體而言你可以想成 M$ 來面試。公司福利的話看是指部門內還是公司內，沒聽過部門內除了有限制的 WFH 外有什麼特別的福利（但還是落後不少外商），剩下所有石頭員工是共享的。
+
+很多人只分享薪資，我這邊*強烈*建議要和其他家公司比較時可以多考慮一些和薪資無關的問題（當然錢還是很重要，而且錢真的要說也不少），例如問你的面試官：
+1. 部門平均工時（WLB）
+2. 進去後明確的工作內容（是否符合職涯發展）
+3. 流動率及最近離職人員的原因
+
+以上都是明確應該要可以回答的出來的客觀資訊，當然不保證面試官會怎麼回覆😂，不過面試本來就問題多多益善，這邊點到為止。
+
+另外最近我沒聽過有人願意推薦自己朋友進來，但也許原因很多啦，以上。"
+,11/19/2021 9:25:52,石頭 艾斯 (往上對就知道),關渡捷運站,2021,Software Engineer,128w NTD,0,0,32w NTD,L5,4,"公司的 WLB 很差, 不太重視員工的成長, 最近也越來越多 Mid Level 離開"
+,11/22/2021 22:13:42,Cadence,台灣,2021/08,Software Enginner,1.4M TWD,,,5% bonus,,1,
+,11/22/2021 23:28:57,🪣x資訊,內湖,8h,Pg強轉sa,456k,0,0,年中+年終2個月 績效沒意外2個月,T1（最低的）,1.2y,需要on call
+,11/26/2021 2:53:21,祥x資訊,中壢,2016,工程師,450k (twd/year),0,,1month,資深工程師,5,台北以外 人數小於20人的公司都很血汗
+,11/26/2021 14:47:10,Amazon,Bay Area,2021,Software Dev. Engineer,"$148,400 USD","128K, 5% 15% 40% 40%","40,260 USD 1st year, 40,040 USD 2nd year",None,SDE I - NG,,"Relocation: 7000
+-----------
+前幾天被email通知2022入職的薪水調漲，所以這是新offer letter上的數字。TC從大約170K漲到190K-200K。
+目前只聽到New Grad的漲了，不確定組招/社招的有沒有調。"
+,11/29/2021 15:44:31,Oracle ,Seattle ,2022/11,Principal engineer ,195k USD,6900 units / 4 years,30k / 2 years ,NA,Principle ,5.5,
+,11/29/2021 15:53:32,Flyhome,Seattle ,2021/09,Staff engineer ,180k USD,30000 units / 4 years (目前估值$2.x /unit),0,0,Staff software engineer ,5.5,
+,12/4/2021 3:01:17,Stripe,Seattle,2021/11,Software Engineer,134.4k USD,78700 USD / year,50k first year / 20k second year,,New Grad,0,relocation: 10k
+,12/4/2021 20:45:56,LinkedIn,Sunnyvale,20211204,Senior Site Reliability Engineer,180k,RSU 100k / quarterly vesting over 4yr,0,10% salary,L4,5,
+,12/6/2021 16:44:16,Airbnb,Beijing,2022 Fall,Software Engineer,320k CNY,60000 USD / 4 years,,15%,L3 (G7),new grad,環境很漂亮
+,12/6/2021 16:45:02,ASUS,關渡,未滿一年,SIPI工程師,56K NTD,未知,無,未知,,未滿一年,
+,12/6/2021 17:00:31,SmartNews,San Francisco,8 hrs per day,Senior Software engineer,190000 USD,,,20000 USD,,2.5,
+,12/6/2021 17:03:49,SmartNews,San Francisco,2019-jun,senior software engineer,190000 USD,,,20000 USD,,16,
+,12/6/2021 17:18:03,Amazon,台北,責任制,SDE1,1800k,1200k,"第一年：360k, 第二年：24k",,L4,2,
+,12/6/2021 17:29:43,Appier,信義區,2年,Sr. Engineer E3,170K  NTD,400 K,,2 Month,E3,2,
+,12/6/2021 17:34:45,某 Tier 2,新加坡,2021,SRE,78k SGD,0,6.5K SGD,20K SGD,New Grad,0,
+,12/6/2021 17:36:38,蝦皮,新加坡,2021/09-2021-12,Software Engineer,7000*12SGD,48000SGD分四年,,1-3個月,Engineer,3,搬家費4500SGD，上班不用打卡
+,12/6/2021 17:37:01,Appier,台北,2021/10,Backend Engineer,150w NTD,0,0,2個月,,碩士剛畢業,
+,12/6/2021 17:37:54,台達電,台灣 內湖區,2021,資深軟體工程師,1300000 NTD,N/A,N/A,,,5,
+,12/6/2021 18:09:46,資訊工業策進會,台北市松山區,2021/12/7,正工程師,95k TWD,,,,,8,
+,12/6/2021 19:21:38,中華電信,桃園楊梅,2015 -> now,研究員,120w NTD,員工購股信托，大約7折。,,,,6y,一堆名目獎金，總計大約19個月。
+,12/6/2021 19:44:48,博弈產業,台灣台北,2021/4,資深前端工程師副組長,12*112k 台幣,久留兩年100K,0,年終 月薪*2,,140W,加班就有計程車福利
+,12/6/2021 19:53:15,NetBase Quid,內湖,2021,Staff Software Engineer,190 萬 twd,,,30 萬,,12,
+,12/6/2021 20:06:48,UxxxTech 創x（博弈）,內湖,2020,FE,75k TWD*12,N/A,N/A,2 Months + 1 Month bonus,N/A,1,老闆因疫情被調走，跟代理負責人打好關係或去他在公司裡搞的副業公司當兼職員工可以立刻升職級（參考用）和加薪，沒打好關係要小心被公然詛咒
+,12/6/2021 20:24:20,和碩聯合科技,台北關渡,2021年12月,軟體工程師,70萬台幣左右（視獎金而定）,無,無,2個月+一些績效獎金,工程師,4個月,公司補助午晚餐，一年多放7天假還有一些大大小小的福利補助，部門非主要事業處很適合養老（但主要還是依部門而定）
+,12/6/2021 21:21:32,菜蟲農食,台北市,人少不說,Software Developer,1.4M,"260,000 shares, strike price at US$0.08",N/A,N/A,N/A,N/A,
+,12/6/2021 21:57:18,資訊工業策進會,台北市松山區,2017/08,副工程師,700K TWD,沒有,沒有,固定2個月底薪(不包含餐費),,3,工作氣氛活潑，由於是研究單位，可以摸許多前瞻的資訊技術，公司也會補助會內教育課程，很適合新鮮人來這裡從無到有累積技術和人脈，也很適合在外面業界打拼累了回鍋回來養老，如果本身就是台北人無買房壓力，相當推薦來這裡
+,12/6/2021 21:58:38,Trend Micro,大安區,4y,SRE,95萬台幣,14萬台幣,0,年薪4%,資深,7,可以遠端
+,12/6/2021 22:06:43,大X猩,TP內湖,20201230,軟體工程師,102W TWD (14month/y),0,0,1month~1.5month,,~=(109~112),
+,12/6/2021 22:45:54,IBM Taiwan,南港,2019/07,Software Engineer,200萬 TWD,無,無,接近於無,Band 8,10,
+,12/6/2021 22:51:32,天旭,101,2021/12/5,Naeb,130000 TWD,,,400000,,3,
+,12/6/2021 23:37:18,趨勢科技,台北,2020/03,SDET,920K TWD,0,0,0~8% 年薪,engineer,2.5y (當時的),"一開始解題 easy~medium 的題目三題
+後面就聊過去的經驗、為甚麼換工作等
+面試整體感覺是還可以
+缺點是調薪速度慢"
+,12/7/2021 2:02:24,光時代,中正區,2021/9/1,IOS 工程師,45.6K 台幣 ,,,,,,
+,12/7/2021 2:29:47,趨勢科技,台北市大安區,3y,Engineer ,135 萬 TWD,18萬,0,3萬,Senior ,3,老闆說一定給我們在貧窮線以上的薪水
+,12/7/2021 3:55:38,ByteDance,新加坡,2022/1,Backend engineer,7500SGD * 13.5,RSU 20000 SGD 分四年,5000 SGD,1.5 個月薪水,New grad,0,
+,12/7/2021 3:57:28,DoorDash,日本東京,2021,Staff Engineer,15 million yen,40 million yen for 4 years,1.3 million yen,無,E5,7,
+,12/7/2021 4:18:56,Netskope,CA，台灣信義區有子公司,2021/09,Software Engineer,150萬 NTD,1500股，分四年，strike price 8.5,0,未知,,2y,希望公司順利IPO
+,12/7/2021 4:31:05,ByteDance,新加坡,2020/10,Research Intern,5K SGD * 12,,,,,,Daily SGD $15 Deliveroo credit for lunch/dinner
+,12/7/2021 4:39:38,Binance,remote(Taiwan),xxxx,Software Engineer ,120000ntd,no,no,4-6 months ,T3.1,2y,拋磚引玉 想知道一樣在幣安其他人的薪水是怎樣的
+,12/7/2021 5:30:16,Shopee,新加坡,2021-3,Backend engineer,7k sgd,"68,000 SGD worth of RSU allotted over 4 years.",2k,"Up to 3 months of performance bonus at year-end, based on your performance and pro-rated according to your service length for the year",New graduate ,0,"Outpatient Medical Claims (inclusive of Dependants): 1,000 SGD per year (Single), 1,500 SGD per year (Married with no children), 2,000 SGD per year (Married with children)
+Dental & Optical Claims: 300 SGD per year
+Annual Leave: 18 days
+Medical Leave: 14 days
+Maternity Claims: 8,000 SGD per delivery. Both female and male employees are eligible to claim.
+Surgical & Hospitalisation Insurance 
+and many more; attached is the full list of corporate benefits working in Shopee, for your perusal"
+,12/7/2021 5:31:10,Bytedance ,Singapore ,2021/3,Backend engienee,7k sgd,0,10k sgd,Up to 2 month,,0,
+,12/7/2021 6:10:41,Synopsys,新竹,2021下半年,R&D II,112K TWD / month,,,12%,65,0 (Fresh grad,competing offer  基本價碼應該低一點
+,12/7/2021 6:27:38,美光,桃園,2021年12月7日,E1,84K,,,,,2 months,
+,12/7/2021 6:27:40,Houzz,台灣居家遠端,2021/08,Software Engineer ,160w TWD,,20w TWD,,L3,1.5y,"大學畢業一年。
+一般面試分成三關，考leetcode 為主，搭配一些簡單的behavior 。第一關超 easy ，考你是不是正常人。我自己第二關全部聊上一個工作經驗，第三關一題約 medium 。雖然都是leetcode ，但不太需要刷，考官還是會看你的技術能力。
+工作方面還不錯，因為有超多技術債，代表你有很多發揮的空間，想改就改，另外可以碰的東西也很廣。
+由於美國的engineers 大部分都是華人，所有英文只要夠用就好，開會時間大多排在早上八九點，幾乎不會要你半夜開會。
+聽說每半年會review 一次，team lead 也會盡量幫助你promotion 。辦公室聽說過年前都不會有，而且也還沒確定會不會租專用辦公室。"
+,12/7/2021 6:37:47,Taiwan AiLabs ,北車附近，疫情後居家,2021/02,Software Engineer ,140w TWD,,,,,1y,老闆的想法跟謎一樣的公司，流動率極高，組織超平坦，又或者說完全沒有架構。想幹嘛就幹嘛，只要每個月sprint review 有東西講就好，可塑性極高。年度績效完全沒有 metrics 可循，單純靠老闆平常對你的印象好不好，team lead基本上也左右不了什麼。好處是可以學很新的技術，看到什麼都可以拿來用一下，一個專案通常做不久又換下一個，所以沒有技術債問題。
+,12/7/2021 8:11:23,Google,新北,2021/04,SWE,194,55k USD,0,15%,L4,4,唯一缺點是要很早起來跟美國開會
+,12/7/2021 15:33:44,Microsoft,Seattle,2021/9,SDE,128K,130K/4y,30k/2y,10-20% base,60,2 YOE,
+,12/7/2021 17:22:06,KKday,台北,2021,工程師,744k,n/a,n/a,0.5~2個月,n/a,2~3,
+,12/8/2021 3:12:31,聯詠科技,新竹,2021/12,軟韌體工程師,105~115w NTD,未知,No,未知,E6,< 1,非主力部門
+,12/8/2021 3:46:40,Meta (Facebook),London,2020/06,"Software Engineer, Infrastructure",79k GBP,"170k USD, 4-year vesting",,10%,E4,7,
+,12/8/2021 3:47:21,Meta,"London, England",2017 Sep -> Now,Software Engineer,£105k,"RSU Onboard $144k, yearly refresher around $100k",0,15% of base,E5,9 years,"Full Relocation from Taiwan to UK, and UK tier 2 visa"
+,12/8/2021 6:51:09,Google,新北,2021/04,SWE,194萬 TWD,55k USD,0,15%,L4,4,"唯一缺點是要很早起來跟美國開會
+上一篇忘記標示台幣，怎麼可能給194k美金 QQ
+可以幫我把上篇砍了嗎"
+,12/8/2021 9:07:53,趨勢科技,台北,2021/02/28,Software Engineer in Test,742k NTD/year,0,0,0,Junior,0,
+,12/8/2021 9:11:33,趨勢科技,台北,2020/12/31,QA,900K 台幣,無,無,有一個月就偷笑，少到不會去想,Senior,3,1元可樂
+,12/8/2021 9:17:05,Amazon Web Services,台北信義區,2020,Cloud Support Associate,760K TWD,"1,180K TWD/4y",700K TWD/2y,based on performance,L4,new grad == 0,對在台北的新鮮人來說，加一加算下來的package是很有競爭力的
+,12/8/2021 19:12:35,博弈產業,台北大安區,2021/3~now,SWE,110k * 14 TWD,n/a,n/a,1~2月 ,senior,6,三節生日禮金，優於勞基法病假和特休，餐費補助，吃不完的零食，高級升降桌椅，加班計程車費報帳
+,12/8/2021 23:10:23,Google,"Mountain View, CA",2022,Senior Software Engineer ,198k USD,"110k USD refreshment, vesting equally in 4 years",N/A,38k USD,L5,5 years,"Target bonus: 15%, Actual: 23%"
+,12/9/2021 2:48:32,博弈產業,內湖,2021/12/9,QA,110w NTD,n/a,n/a,n/a,mid-level,5,願意出來分享的工作相關資訊或技術的QA好少 QQ
+,12/10/2021 7:46:11,Garmin,桃園林口,6m,Software Engineer 2,120M NTD,,,4m,,0,提供宿舍（公司附近，公司和房東承包）。ESPP 85折，最多薪資10%。買錶八折和一週兩天WFH。內推工程師獎金6w/人。餐補
+,12/10/2021 18:03:17,叡揚資訊,台北中山區,2015 -> 2019,SA (開發+維護+客服) ,58K TWD,員工自購,,2個月 + 績效獎金(有時高有時無),,7,"彈性上下班、三節獎金1K TWD、生日獎金0.5 TWD，原本有購買電腦輔助2021年取消。
+起薪30~40K，面試難度不高，後續加薪約每年2k，各部門狀況不一，目前支援與換過部門，都是人手不足的狀態，如果抗壓性夠強，年資超過一年就會包含寫程式以外的事情。"
+,12/10/2021 18:46:40,NXP,Taipei,2021/07,CSR,840k NTD,n/a,n/a,2-3 month,,1,"1. 可用每月薪資10％ 以85折認股, 
+2. 疫情期間每週可選2d天WFH"
+,12/12/2021 17:21:33,趨勢科技,台北市大安區,2020,Staff Engineer,1.7m / yr,150k / yr,,~150k / yr,,10,公司不會讓你買得起房子，但保證會在貧窮線以上。
+,12/12/2021 18:13:37,Binance,Remote,-,Senior DevOps Engineer,1.44m TWD,0,0,4-9 Months,T3.2,2y,也是拋磚引玉，希望更多幣安人出來分享
+,12/14/2021 5:32:22,陸資手機研發公司,台灣台北,2019/8,資深工程師,250w NTD,0,0,0,16,8,無福利
+,12/14/2021 5:35:38,Yahoo! 雅虎,台灣台北,2019/09,軟體工程師,105w,有股票(獎金)但不多,0,base * 10%,L2,2,畢業入職目前已待兩年
+,12/14/2021 19:37:39,Indeed,SFO or NYC,2021/10,Software Engineer (Remote),"127,500","39,500","15,000",10-15%,New Grad,1yr,"1. 畢業前抽 H1B, 取得 H1B 90天後才能開始跑綠卡, 是否 batch process 看當時 office 的數量.
+2. promotion: max(next_level_band, your_current_tc * 1.06), band可以參考 jd
+3. 用 Meta compete後只漲了 10k sign-on
+4. SFO, NYC 的薪資比 Austin 高約兩萬的 base"
+,12/14/2021 19:43:04,Broadway Technology,NYC,2021/10,Software Engineer,130k,"還沒上市, 相當於壁紙？",10k,10-15%,New Grad,1,"1. Onsite 是為期三天的活動 (其中一天面試) 有晚宴、brunch、保齡球、看電影(可以躺平然後無線點餐的那種)，住的飯店也相當不錯，算是蠻好玩的體驗而且很賺的感覺哈哈
+2. Offer 給得相當沒有誠意，說只有10個位置，先到先得"
+,12/14/2021 19:54:21,Meta,Menlo Park,2021/11,Software Engineer,"129,000",150k,50k,10-15%,E3,1,"1. 可以帶衣服讓公司的 laundry 部門洗+摺
+2. 最為人詬病的WLB好像有試著要變好, 因為績效考核從一年兩次變成一年一次
+3. 不給 compete
+4. 搬家費: 會有個團隊來你家打包+運送, 另外有 10k的 budget 可以用做其他用途或變現"
+,12/15/2021 1:42:44,FAANG,新加坡,2021,Senior Product Manager ,190K SGD,200K USD/ 4 Years,N/A,15%,,9,跟灣區的差異是 Stock。薪資（稅後）因為新加坡低所得稅，所以其實很接近。
+,12/17/2021 19:58:35,Meta,Menlo Park,2021/11,Software Engineer,129k,220k,75k,10-15%,E3,new grad,上一篇 Meta 的薪資是我分享的，今天又禮貌性地拿 Google offer 問了下能不能 compete，當下也被拒絕了，但幾小時後又說重新 review 了一下面試表現 blabla，決定給一份 exceptional offer: 股票+70k、sign-on +25k
+,12/20/2021 21:19:52,Yahoo,南港,2021/11,Software engineer,105w TWD,0,0,10% base,IC2,0,
+,12/21/2021 21:03:06,某hedge fund,NYC,2021/12,Software Engineer,175k USD,0,125k USD,100k USD,New grad,< 1yr,"Relocation 10k USD
+因為樣本數太少容易被認出來就不寫哪家了XD"
+,12/22/2021 8:55:15,趨勢科技,台北,2019,Software Engineer in test,57k*14,0,0,0,,0,0
+,12/23/2021 17:55:11,Wistron,新北汐止,2018/12-2021/12,Software Engineer,1.1M NTD,,no,"三節: 2M, 績效: 130k, 分紅: 215k",senior(09),3+,"軟體技術低, 組織很不扁平, 薪資結構底薪低獎金多, 代工廠思維, 福利算好老人生活, 有上下班交通車, 有加班費, 每年活力假平均4~5天, 免補修"
+,12/25/2021 21:14:25,Google,"Sydney, Australia ",Dec 2021,Software engineer ,115k AUD,104k USD 33/33/22/12,15k,15%,L3,3,雖然被downlevel但是Google還是願意match current compensation 
+,12/25/2021 22:25:42,AICS,關渡,2021/07,SWE,120W NTD,NA,,30W NTD,L5,0,"面試完全靠 Leetcode 大概 Medium 難度左右。
+面試表現會決定薪水高低。不是很明確的晉升道路，但是對於新鮮人很友善。"
+,12/28/2021 9:35:12,Google,"Sunnyvale, CA",12/27/2021,Software Engineer,"204,000","550,000","35,000",15%,L5,6,Rejected offer 雖然這個還算比較不low ball了。他們也不願意match其他offer or current pay。基本上是確定G現在是很難跟META比大包了。 
+,12/29/2021 2:02:37,Amazon Web Services,台北,2021/06,Cloud Support Engineer,2100000 NTD,0,0,0,NA,4,110w base + 100w stock = TC 210w NTD.
+,12/29/2021 22:42:14,華碩AICS,關渡,2021,SDE II,1.4M TWD,n/a,n/a,350-400K,rank 6,4,專案做的東西常常換來換去換來換去，不一定能堆積自己想學的技術
+,1/1/2022 1:35:51,AICS,關渡,2020,SDE II,1.8M,0,0,600-800K,L6,6,
+,1/3/2022 19:30:56,台灣某電商CRM開店平台,台北,2021/05,Product Manager,950k TWD,N/A,N/A,N/A,Junior,3+，PM新手,可私訊分享
+,1/4/2022 21:58:18,GSS,台北,2014~,PG,45000*14,NA,,僅年終,,>7,"基本中型公司福利
+工作工時一日8+6，各項產品與客戶接觸機會多，具備學習與挑戰"
+,1/5/2022 17:33:10,Coursera,"Mountain View, CA",2022,SDE I,"140,700 USD",150k USD,"12,500 USD",10% of base salary,,NG,"Fully remote, unlimited PTO"
+,1/6/2022 14:08:11,Starkey,Twin cities area,2022,Electrical Engineer I,"72,000USD",,2000USD,5% incentives 看公司每年的performance,,0,
+,1/12/2022 4:10:37,Apple,Taipei,2021,Swe in test(contractor),月薪15萬，年薪180萬,0,0,0,Unknown ,0,"約聘職缺
+做蘋果底層作業系統（core os)的內部測試工具
+會去上海和美國出差
+主要是寫c/c++
+上班地點在微風南山
+目前剛畢業，以約聘又是測試的職缺角度來說
+應該是還不錯的待遇"
+,1/16/2022 6:53:43,Meta / Facebook,Menlo Park,2022,SWE,124k USD,150k / 4yr ,50k USD,10%,New Grad ,0,
+,1/17/2022 16:37:24,Coinbase ,Bay Area (Remote),Jan 2022,IT Engineer ,95k USD,"20,000 per year (every Q)",N/A,5%,Lv3,5,"面試進度很快整體感覺很好，目前還在抉擇到底要不要換公司因為現在的公司除了比較小（200多人新創）之外WLB, culture and people真的是好的沒話說。兩邊都辦簽證。"
+,1/20/2022 14:57:33,Meta,Remote (Seattle WA),2022 Jan,SWE,200k USD,637k USD 4 years vested quarterly,70k USD,15%,E5,9 years,Behavioral 一定要提到關鍵字”empathy”
+,1/24/2022 6:54:02,Houzz,Taipei,2022,Backend engineer,135w TWD,80w TWD vest for 4 year,0,0,New graduate ,0,"就刷題
+聽說可以不用進辦公室"
+,1/28/2022 3:56:57,AICS,"Taipei, Singapore ",2021年末，2022年初,軟體工程師,台北：1440000台幣，新加坡：94900新幣,0,0,台北：360000台幣，新加坡：35100新幣,New graduate ,0,"1. 總包：
+台灣：180w台幣
+新加坡：135k新幣
+但是獎金不一定拿得到，我有問人資，他也這麼說
+2. 工程師主管人很好
+非常客氣
+人資常常臨時打來而且會奪命連環call 
+例如兩小時打五通之類
+不喜歡約時間
+約時間也會晚個半小時以上才打過來
+人資讓人感受不太好"
+,2/4/2022 7:52:10,A蛇,汐止,2019,Engineer,45*14K,,,"年終1個月
+績效1～2個月",A,2,彈性上下班 不用打卡
+,2/7/2022 4:33:29,17Live,Taipei,202112,HQ ENG,1.2M TWD 14個月,,,,IC3,3,
+,2/9/2022 5:03:38,華苓,新竹,2022,高級工程師,504k ,null,null,2 month,,3,
+,2/10/2022 22:30:14,Snapchat,深圳,2022,SWE,710k RMB,48k USD 一年,n/a,10%,,,
+,2/21/2022 0:01:57,樂天,東京,2021/10,Application Engineer,750 萬 yen,46 萬 yen,,,,5,
+,2/25/2022 6:54:43,趨勢科技,台北市大安區,2022,Devops engineer ,120-130萬台幣,0,0,我只經歷過4-6%,Junior,1-2年,先刷leetcode easy and medium再面試、2022結構性調薪、遠距上班、1元販賣機、遠距工作可以搬回老家省房租
+,3/2/2022 20:15:06,趨勢科技,台北市大安區,2022,Staff Engineer,175w TWD,20w~35w,0,5%上下的年薪,Staff,,2022有感結構性調薪、遠距上班、上班時間彈性、合理的工時
+,3/2/2022 21:57:21,趨勢科技,台北大安區,2022,Sr. Eng,150萬台幣,12萬台幣 /4年,,年薪的4-6%,Sr.,,2022結構調薪有感
+,3/3/2022 6:58:46,趨勢科技,台北市大安區,2022,Sr. Staff,200W+ TWD,40萬+ / 4 years,,4~5%,,10+,練功可以，買房不能
+,3/19/2022 10:00:51,趨勢科技,台北,8+年,Sr staff,2M+,40萬+ /四年,沒聽過,4-6%,,,
+,3/23/2022 17:47:13,Dell,Dublin,2022,Software Engineer,53k 歐元,,無,尚不知道,最初階,2,是female的program，所以感覺面試比較輕鬆，重點在溝通能力，沒有考leetcode等級演算法。剛拿到offer而已，詳情工作之後再分享
+,3/25/2022 6:33:13,Trend Micro,Taipei,2022/03/25,Sr. Engineer,NTD1300k,0,0,~0,Senior,2~3y,公司滿足食衣行不包住，似乎要結束remote了
+,3/25/2022 6:34:39,Trend Micro,Taipei,2021/12/01,Engineer,NTD856k,0,0,0,Jr.,2y,visibility is the key
+,3/27/2022 2:36:38,Trend Micro,Taipei,2022/03,Frontend Lead,1500k NTD,,,,,,
+,3/28/2022 3:14:28,台達電,內湖,2022,資深軟體工程師,116k NTD,,,,,6,
+,3/31/2022 9:33:59,LINE Taiwan,Taipei,2022/4/1,Front-end Engineer,930k TWD,0,0,Avg. 15% 底薪,I1 New Grad,1,三節獎金
+,4/2/2022 2:41:05,Appier,Taiwan,2021,software engineer - front end,150W TWD,,,,E3,4,"聽內部朋友說公司流動率很高, 由於加薪幅度相當低, 薪資級距沒有對應市場提升
+開的薪資也比其他拿到的offer開的薪資還要低"
+,4/2/2022 2:42:45,Appier,Taipei,2022/01,Backend developer,138W TWD,,,,E3,4,"調薪幅度低, 公司只願意花大錢請高層"
+,4/2/2022 2:44:35,Appier,Taiwan / Taipei,2021/10/04,software engineer,135W TWD,,,,E3,2,"福利: 有年度社團補助300元
+調薪: 3-5%"
+,4/2/2022 2:47:03,Appier,Taipei,2021/03,software engineer,160W TWD,,,,E3,4.5 year,"加薪幅度低,　薪水不透明，
+公司找人標準tier1.5, 實際給薪tier3 "
+,4/2/2022 2:48:27,Appier,Taipei,2021,software engineer,120W TWD,,,,E3,2,"零福利
+半年加一次薪"
+,4/2/2022 2:50:48,Houzz,Taiwan/Taipei,2021/06,Front-end,160W TWD,,,,,3years,"半遠端 之前有共享空間辦公室
+WLB
+對junior 薪水還可以"
+,4/2/2022 2:51:35,Houzz,Taiwan/Taipei,2021/09,software engineer,180W TWD,,,,,3 years,
+,4/2/2022 2:52:16,Shopline,Taipei,2021,software engineer,150W TWD,,,,,3years,
+,4/5/2022 0:12:35,ASUS,關渡,2021/3-now,Software Team Leader,63000/month，一年不到150,,,7個月,,五年,WFH?
+,4/7/2022 0:40:14,Crypto.com,台北(Remote),2022/03,Software Developer,46560 USD,46560 USD CRO token + RSU,0,未知,,2.5,
+,4/7/2022 5:57:44,台積電,新竹,2021-03-01,IT Engineer,820400 TWD,,,,31,0,
+,4/12/2022 6:34:46,104科技,新店,2020底,工程師,49000 NT,0,0,2.5月,,3,跟竹科差不多 妹子多?
+,4/12/2022 9:25:11,星展銀行,內湖,2022,Analyst,700k NT,,,2-3 months of pay,,2,
+,4/20/2022 11:17:21,Appier,信義區,2022,IT Engineer,70k TWD,,,,E3,,福利少、WFH無補助、調薪>5%、離職率高同期的一年都陣亡
+,4/21/2022 6:06:45,JW Player,"Eindhoven, Netherlands",2022 May,Software Engineer ,54000 Euro,菜雞第一年沒有股票，之後換合約應該會有，會再分享,沒有,沒有,Entry Level,1,面試考刷題(力扣 Medium左右)，但會有好幾關，會跟PM面，有被問一些scrum的流程，每個月有一天週五mental health leave
+,4/22/2022 7:31:20,趨勢科技,台北,2022,Sr. Engineer,135w TWD,5 - 9w / yr,,忽視,sr,8,社團很棒
+,4/25/2022 5:45:31,Cyberlink訊連,新店,2022/01,Sr. Engineer,140w TWD,,,2m,,3~4y,
+,4/26/2022 8:45:29,17LIVE,台北,2021,Engineer,1.2M NTD 14個月,,,,IC2,0,
+,4/26/2022 20:24:52,17Live,Taipei,2021,swe,120w TWD 14個月,0,0,看運氣,junior,0,樓上跟我長一樣我還以為是我
+,4/26/2022 20:43:13,17LIVE,Taipei,2021,SWE,98w TWD 14 個月,,,,IC3,2,
+,4/26/2022 23:05:37,TSMC,新竹,2022-03-01,31,1050000,,,,,1,
+,4/29/2022 21:00:48,Ubiquiti,台北,2022/2,Backend swe,1m 新台幣,無,無,有，未知,,0,被lowball了qq
+,5/2/2022 9:11:27,IBM,台北,2021年7月,Application consultant,960K TWD,0,0,0,6G,0,
+,5/4/2022 3:53:47,趨勢科技,台北,2022,Engineer,1.15M TWD,,,3~5%,,4,"一開始會有前測，難度大約是 Leetcode easy ~ medium, 通過測驗才會進面試，面試時對於履歷內容、工作經歷問得很詳細，一定要熟悉自己履歷上有寫的東西"
+,5/11/2022 20:38:37,Bytedance,Singapore,2022/4, Backend Software Engineer,8k SGD * 12,RSU 200 分四年,0,average 3 month,2.1,3,
+,5/12/2022 3:57:45,Google,Taipei,2022/03,L3,1.7m NTD,53k USD/4y,20k NTD,15% up,L3,3y,
+,5/12/2022 4:02:07,Appier,Taipei,2022/03,Senior backend engineer,1.6m NTD,說股票發放計畫還在訂定中,0,0.32m NTD,,3y,
+,5/12/2022 4:05:48,Houzz,Taipei,2022/03,Backend Engineer,1.6m NTD,0.3m NTD / 4y,0,,Jr.,3y,
+,5/12/2022 4:14:17,Houzz,Taipei,2022/03,Backend Engineer,1.6m NTD,0.3m NTD 一年給一次（上一篇寫錯了抱歉QQ）,0,,Jr.,3y,上一篇寫錯重發一次
+,5/12/2022 23:28:29,Hedge Fund,Taipei,2022/03,SWE,1500K TWD,,,,JR,0,
+,5/13/2022 6:14:08,Walmart Global Tech,"Sunneyvale, CA",2022/5,Data Scientist,130k USD,25k 3 years vesting,25k,16%,,0,搬家費6500左右
+,5/13/2022 11:19:00,Crypto com,Taipei,2022,BE,135w,135股票加135代幣 分四年給,無,,Jr,3.5,聽說人事凍結了
+,5/16/2022 14:18:09,ASUS,關渡,2022/05,PPM,700k TWD,,,,,1年,
+,5/16/2022 15:18:43,Amazon ,Bay Area ,2022/04,Software Engineer ,150k USD,"120k USD, 5% 15% 40% 40%","60k, 50k",,SDE I,2.5,Relocation fee 7k USD
+,5/17/2022 2:37:13,Opennet 開網,Taipei,2021年6月,Software Engineer,1.35M TWD,N/A,N/A,0.5M TWD,Medium,1,"Team Launch, Team Building"
+,5/19/2022 6:51:38,Playsee,台北 南港,2022,後端工程師,120w TWD,,,依績效每季發放，0-2個月,Senior ,4,免費三餐（叫外送），無打卡，無請假上限（皆有薪假）
+,5/26/2022 7:50:21,歐付寶 OPay,南港軟體園區,2016/02,Software Engineer,0.63M TWD,,,0,Junior,0,
+,5/27/2022 2:50:28,Mujin Corp,"Tokyo, Japan",2022,Backend System Engineer,7.5M JPY,,,,new grad,,This company don't need Japanese and I think is friendly to a new grad overseas
+,5/27/2022 23:14:50,Appier,Taipei,2022,Front End Engineer,1.2m TWD,240k 分四年每半年給一次,,,junior,2,
+,5/30/2022 21:25:41,緯穎科技,汐止,2022,Senior RD,1.4m NTD,0,0,,9,3,
+,6/2/2022 2:14:40,博弈,台北,2022/05,資深工程師,1.3m TWD,,,3~5個月不等,,5,尾牙是抽獎金，比一般公司多吧
+,6/3/2022 3:41:03,Health tech startup,倫敦,2022,User Experience Researcher,£58k,£33.5k 分四年給,,,mid-level,2.5,in-house 廚師供應早餐午餐和點心、in-house 諮商師、學習金、wellness bonus
+,6/5/2022 21:24:16,台灣人工智慧實驗室,台北車站附近（疫情後全遠端，但聽說已經改成要去公司了）,2021/12,Engineer,160w TWD,,,,,3,認同上一個人寫的，去年公司應該有好幾十人加入，但公司總人數好像一直維持在140、150左右沒變。那邊同事都滿好相處的，很多人離開都去Google，只是公司經營方式比較謎，聽說別組有重要員工被PIP不知道原因，還有公司的人資會要你離職日不可以寫禮拜天。
+,6/6/2022 0:27:59,MOXA,新北市新莊,2020 -> now,軟體工程師,82萬 TWD,無,無,看考績給4~6個月,,2,獎金什麼的都是要看主管，主管紅人獎金拿多多，除此之外都平平
+,6/6/2022 0:35:46,趨勢科技,台北,2022,Sr. Engineer,126萬 TWD,有，沒實際進去不知道多少(視當年度表現情況),無,HR口頭說平均5%年薪,Senior,3,純分享拿到的offer薪資
+,6/7/2022 2:18:55,Playsee,台北 南港,2022,後端工程師,98w TWD,,,0-1,,4,
+,6/7/2022 22:11:07,鼎新電腦股份有限公司,新店,2021,Manager,1800K NTD,很多(但看人),,,,,"台灣最大ERP公司，全球市佔率超過7成，台灣6個營運據點，包含中國大陸26個，馬來西亞，越南，泰國等分公司。
+規模大，制度高，自由，福利不錯，學習資源多，壓力非常大，加班高，成長非常快的公司。
+我離職後投什麼中什麼，非常適合磨練。"
+,6/7/2022 23:21:02,Taiwan AI Labs,北車附近,2022/06/02,Senior Software Engineer,1.5 M TWD,No,0,50k,Senior,7y,常常感覺不太安定，流動率高。老闆有時會在假日 call 底下的人
+,6/11/2022 3:40:51,Circle,Taiwan (Remote),2022/04,Site Reliability Engineer I,57K USD,"45K USD (25,25,25,25)",0,7.50%,L1,0.5,
+,6/11/2022 4:02:55,Binance,Remote,-,Senior Data Analyst,49k USD,,,4 months minimum,3.1,,
+,6/11/2022 23:40:08,HomeXin (Home 心),Taipei,2022/02,Software Engineer,1.4M TWD,,,,,1,
+,6/12/2022 22:04:51,Adobe,Bay area,2021/08,Machine learning engineer,150k USD,400k USD 分四年,30k USD,15%,3,PhD new grad,
+,6/13/2022 23:10:49,Amazon ,SF,2022/4,Sde,260k usd ,,,,L4,2,
+,6/15/2022 0:05:57,Circle,Taiwan(Remote),2020/06,SRE,2300000 NTD,47600 USD,0,10%,,4,
+,6/15/2022 6:35:51,Houzz,WFH,2021/07,Software Engineer,1400000 TWD,估值800000TWD 分四年發,0,0,L3,1,目前還沒什麼福利 但在家工作完美
+,6/15/2022 6:49:09,MTK,新竹,2020/09,E7,1120k 台幣,,,分兩次 加起來大概 700k,,2,旅遊補助 餐費補助 加班費 育兒補助  想得到的幾乎都有 
+,6/15/2022 22:54:20,Taiwan AI labs,台北車站附近,2022,Engineer,140m NTD,,,,,2,"經營上就說一套做一套,說是第一個WFH的公司,
+結果這波疫情起來就叫大家回公司上班WTF!?
+內部一堆人確診,都是同事間口耳相傳,
+公司管理層當成什麼事都沒發生,超級超前部署,大家提早共存
+啊應該是因為老闆忙著在PTT上跟人吵架啦
+同事很優,公司經營不優,薪水/工作壓力的CP不錯"
+,6/17/2022 4:06:39,FST Network,Taipei (Hybrid),2022/06,SRE,1500k TWD/year,,,,,1,Bonus 另計
+,6/22/2022 21:36:54,Binance,Taiwan (Remote),2022/06,DevOps,2M TWD,0,0,35% up,,5,聽面試官說跟兩年前相比穩定許多，加班狀況比較沒那麼兇了（？
+,6/23/2022 5:30:28,Crypto.com,Remote,2022,Software Developer,2M NTD,"2M RSU + 2M CRO / 4y(10, 20, 30, 40)",,,,1,等不到貨的頂規筆電
+,6/23/2022 8:20:48,Pinkoi,圓山,2020,Software developer,850k TWD,0,0,0~15%,,4,
+,6/30/2022 20:03:14,Trend Micro,Taipei,2022,Sr. Staff Engineer,215萬 TWD,40~50萬 TWD/year,n/a,base salary * 3~4%,GGS 10,10,"Salary is not top in market, but culture is good and free"
+,7/1/2022 3:33:47,玩美移動,新店,9:00-18:00（中間休息 2 小時）,Software Engineer,67000 TWD,2022 Q3 IPO 之後可能會配,,2 個月 + 2-3 個月分紅,Junior,0,"年薪整包大概 1072000-1139000
+每年大概調 5%-8%
+每年 5 月、8 月按考績評估升職等"
+,7/1/2022 3:35:20,玩美移動,台北,2022/06,Software Engineer,67000 TWD,2022 Q3 IPO 之後可能會配,,2 個月 + 2-3 個月分紅,Junior,0,"年薪整包大概 1072000-1139000
+每年大概調 5%-8%
+每年 5 月、8 月按考績評估升職等"
+,7/7/2022 19:08:19,Binance,Taiwan(remote),2022/07,Software Engineer,1.62M TWD,,,4~6 months,3.1,,
+,7/11/2022 20:59:31,ServiceNow,Minneapolis,2022,Staff Software Engineer,205k,187k,N/A,15%,IC4,15+,Take 1 month to get offer. Interviews x 4
+,7/13/2022 7:16:17,字節跳動,北京,2022-07,Engineer,1.5M RMB,约 800K RMB / 年,,,,12 年,
+,7/13/2022 10:15:43,博弈產業,台北,2022/07,Backend Engineer,980K,N,N,兩個月+專案獎金+分紅,Jr?,2.5,固定wfh日及運動日
+,7/14/2022 8:15:33,appier,Taipei,2022,software engineer,150w TWD,0,0,15,E3,3,核薪屎尿、沒誠意
+,7/14/2022 11:06:09,Moxa,新北新莊,2022/6,Senior Software Engineer ,114萬TWD,金額未知，第一年執行此制度,,4-6個月,無,7.5y,公司今年採用新的獎金制度.
+,7/21/2022 21:31:15,Crypto.con,Taiwan remote ,2022/3,Sr SWE,2.2M TWD,2.2M 分四年,0,2.2 M 等值CRO 分四年,,6,
+,7/23/2022 3:17:13,Google,Singapore,2022,Software engineer,130k SGD,111k USD 33/33/22/12,13k SGD,target 15% base,L4,3.5y,relocation package: 24k SGD
+,7/27/2022 5:00:05,CommScope,台北,2021/11,Senior Staff Software Engineer,1.8M TWD,,,底薪 10 ~ 15%,,4 年,
+,7/29/2022 3:14:03,樂天,東京,2021,Senior Backend Engineer,8.4M JPY,570k JPY,,2.22M,A,11,沒有住宿補助，只有交通補助，面試難度還好，後來聽說職等A在日本樂天已經算高了.最後稅後低於現職太多放棄.
+,8/13/2022 19:56:23,Dell,Remote US base TW,0,Software Engineer ,1.5M NTD/y,0,0,5-7%,I6,1,"Dell’s PC peripherals to home, 12+8 休假"
+,8/14/2022 23:57:34,趨勢科技,台北大安,2021/12 至今,軟體工程師,870k TWD,,,,Junior,3y,
+,8/16/2022 8:08:59,Qualcomm Taiwan,竹北,2022/08/01,Engineer,1300K TWD per year,60k USD 分三年給,135K,該部門保底 2.5 個月 剩下看績效,New grad,0,目前記住的有，每年五萬的讀書費、電話費；健身房補助、三年一次個人筆電購買補助、MS/phd 學費補助，其他基本的跟一般公司差不多
+,8/16/2022 16:19:02,Amazon,Bay Area,2022/8,Software Engineer,148k usd,"128k, 5/15/40/40",第一年56000 第二年38000,0,SDE1,0,
+,8/16/2022 17:38:12,Google,Taiwan,2022/06,Software Engineer Intern,1110000 NTD,0,100000,0,Intern,0,
+,8/18/2022 16:45:33,Hedge Fund,紐約,2022,Software Engineer,190k usd,0,125k usd,95k usd guaranteed bonus,New Grad,0,"Return offer. Relocation 20k usd, fully remote, WFH set up 5k usd reimbursement "
+,8/20/2022 6:19:47,群創車用部,南科或竹南,2022,車用軟體工程師,56k x14,0,0,4month,,0,
+,8/20/2022 12:22:42,Qualcomm ,Santa Clara,08/15/2022,Senior engineer ,170K USD,130K USD for 3 years,40K USD,10% Cash plus 35K USD,Senior,Taiwan: 4 YoE,Relocation fee: 10K USD
+,8/23/2022 15:03:49,Amazon (AWS),Arlington Virginia,08/20/2022,Software Dev Engineer,129k USD,"111,531 USD","50,100/33,100 USD year1/2",,L4,1 YoE,Relocation included
+,8/23/2022 15:13:23,AWS,Seattle,08/22/2022,Software Development Engineer,200k USD,2400 shares (5% first year),140k/110k year1/2,,SDE2 / L5,3,
+,8/30/2022 7:32:52,聯發科,新竹,2022年8月30日,Cpu team,1800k 台幣,無,350k 台幣,2500k 台幣,E7,3,"跟處長打好關係, 比較能反映在每年的分紅上"
+,9/6/2022 5:35:42,Quantrend,台北 ,2021/07,MLE,Base: 180w TWD,0,0,2~6+ 月獎金  約25w ~ 75+w,,2,"福利很好 有三節 生日 禮金
+每個月聚餐 
+有供午餐 零食櫃 咖啡 等等
+上班地點很方便 就在捷運市府站上面
+Trader的薪水比較高 但門檻也很高"
+,9/9/2022 18:18:44,"NEC Laboratories America, Inc.","Princeton, NJ, USA",03/2022,Researcher,147K USD,23.75K USD/yr Cash Grant (vesting and refresh every 4 yrs or on promotion),12.5K USD (adjusted by year),~17.5K USD (performance bonus),Researcher,4.5 yrs,"- Research presentation followed by interviews with each group member
+- Full relocation reimbursement in most cases including travel and other expenses
+- Pay raise up to 4%/yr or on promotion"
+,9/10/2022 0:39:32,IBM,TAIWAN,2022,Architect,2M TWD,NA,NA,1m,8,8,鼓勵升遷，升遷結構性調薪。學習資源充沛。環境會追趕員工不斷學習新趨勢知識。家庭類福利好。保13個月，有特殊獎金(不在13個月內)。
+,9/10/2022 10:04:56,SiFive,新竹,2021,SWE,1500000,10000股 分四年,,,,0,
+,9/19/2022 1:26:48,Rivo Commerce,臺灣遠端,2022/08,Senior Software Engineer,110k USD,,,,Senior,7,
+,9/21/2022 21:18:22,Microsoft,Mountain View,2022 June,Design Researcher Level 61,145k USD,90k over 4 years,30k,,61,3,
+,10/4/2022 9:31:35,MOXA,新莊,2022,Test engineer,80萬,不確定 第一年執行此制度,0,4-6個月,Junior,3.5,每週任選2天WFH 
+,10/4/2022 20:19:48,多奇,北捷中山站,2022/10,網站開發工程師,750k TWD,0,0,0,,7y,
+,10/8/2022 22:45:14,IBM Taiwan,Taipei,2022/03,Application Developer,713K TWD,,,,06G,0,
+,10/18/2022 3:54:28,King Abdullah University of Science and Technology (KAUST)),Saudi Arabia,"2022 (relocation at March, 2023)",ML Research Engineer,60k USD/year take-home pay (not subject to any income tax)),,,,,1,"·Accommodation: provided by KAUST with fully furnished apartments (worth $7.5K/year)
+
+·Health insurance: provided by KAUST
+
+· Paid vacation: 30 business days + 12 days for Eid and national holidays (about 8 weeks per year)
+
+· Relocation allowance: 15% of base salary"
+,11/8/2022 7:57:23,趨勢科技,台北,2022/10,Engineer,1120k TWD,0,0,有，不固定,Junior,2,
+,11/9/2022 19:17:21,全曜財經 CMoney,新北板橋,2022/11,後端工程師,"69,000 NTD * 13 months",,,,,2 years,口頭 offer
+,11/16/2022 19:41:56,Startup Design House,Taiwan,2022/11,IC design engineer,3M NTD,5.5M NTD (4 years),0,0,Staff,10,可自行決定要不要進公司，工時彈性，但需要晚上(半夜)開會
+,11/16/2022 19:46:30,Startup design house,Taiwan,2022/11,IC design engineer,4.3M NTD,11M NTD (4 years),0,0,,10+,最近談的offer
+,12/16/2022 1:40:46,LINE Taiwan,台北,2021/9,Software Engineer (Frontend main),130k TWD,977401 JPY,無,"年終 1個月
+績效 3.5個月",無,5,"WLB 很讚，但 WFH 制度不友善，管理層堅持走 Hybrid
+公司沒有職等，但就是非主管職的碼農。底薪當時 HR 表明已是這個級別的上限"
+,12/16/2022 2:00:55,TKSpring,台北,2022/12,Senior Backend Engineer,130K TWD,未知,0,1個月,,9,
+,12/16/2022 2:32:45,Agoda,"Bangkok, Thailand",2022/09/01,Senior Software Engineer,222萬 THB,0,37萬 THB,2-4 month ,,4,要搬家到泰國，提供 relocation 補助和簽證協助。每週進辦公室 2 天。
+,12/17/2022 7:22:36,Titansoft,南港,2022/09/01,Product Developer,840K,None,None,100~120K,E9,2.5年,公司文化自由、同事彼此感情很好
+,12/17/2022 8:08:09,台灣加密貨幣新創,台北,2022 04,Senior Product Designer,1300k TWD,8k USD等值Token 分兩年,0,300k TWD等值Token,,9y,
+,12/17/2022 19:15:47,Pinkoi,台北,2022,後端工程師,816k NTD,,,,,2y,流動率高
+,12/18/2022 6:12:21,InnovaSolutions,台北,2022,Senior SDET,96W TWD,,,2m,,7y,
+,12/18/2022 6:34:50,航運相關軟體新創,台北市,2022/04,Backend engineer,1.4M NTD,沒有。募完A輪原本打算公開認股計畫，不過今年都快結束還是沒下文。,,固定2個月,,5,截至目前(2022/12)保持WFH，資深RD很多高手。文化方面有越來越toxic的趨勢，整天畫大餅發大財，然後言論管制越來越嚴重。技術部分...資深來賺錢救世可考慮，菜鳥練功不推。2022/11月剛layoff一波，未來不明。
+,12/19/2022 0:11:45,喬山健康科技,台北市內湖區,2021,工程師,63500 TWD / month,,,1～2,,1 year,公司有獲利應該算穩定，但是要進來就要直接談好薪水，不用寄望加薪，有人離職接管理職才有機會。很注重出勤時間，有點像是國中生早點名。
+,12/23/2022 11:41:58,醫院,宜蘭,2022,MIS,350K TWD,,,60K NTD,,0Y,
+,12/25/2022 3:41:45,PayPay,Tokyo,2023/02,Sr. Backend Engineer,13M JPY,4000,0.5M JPY,Unknown,L3,5,"They support relocation and visas. You can only know what team you'll join once you onboard. WFH, but you need to be a resident of Japan."
+,12/25/2022 3:45:09,17Live,Taipei,2021/09,Sr. Backend Engineer,1.6M TWD,0,0,1~3 months,IC4,5,WFH
+,12/25/2022 5:14:23,17Live,Taipei,2022/02,Backend Engineer,1M TWD,0,0,2 months,IC2,1,
+,1/2/2023 9:37:06,荷蘭fintech,Amsterdam ,2022/12,Data analyst ,62000 euro,40000 euro/4 years,,,,0,
+,1/11/2023 12:07:38,BenQ,內湖,2022,資深後端工程師,70萬台幣……,,,一個月,,4年,謝謝大家原來我被殺大豬殺那麼久……
+,1/18/2023 3:35:22,趨勢科技,台北,2023,Engineer,105萬 TWD,第二年才有,15萬 TWD,第二年才有,,碩畢新人,
+,1/18/2023 6:48:10,playsee,南港,2022,backend eng,1200k ntd,0,0,季獎金 每季快一個月,sr,8,三餐讚零食讚 交通補助 放假無上限  
+,1/30/2023 23:42:33,Binacne,Taiwan(remote),2022/06,Software Engineer,144萬TWD,無,無,Base*35%,,,"1. 面試時，主管跟HR都很會畫大餅，跟你說過去獎金大概是35%等值的BNB，結果進去後，碰上大熊市，今年獎金直接0，CEO說什麼獎勵那些high performance的員工可以拿更多獎金???，結果拿一般考績的員工什麼都沒有。
+2. 請小心注意，想進來最好只看底薪，獎金一定要當成沒有，因為公司隨時可以因為政策調整提高所謂的""Bottom""比例。
+比例有多高? 公司說的算 ㄎㄎ。"
+,2/9/2023 6:15:54,appier,taipei,2018/11 -> now,Senior Software Engineer,1.78 m TWD,"729,026 TWD 分四年",,,E4,4y,
+,2/13/2023 9:46:07,立錡科技,新竹,2023/02/14,資深工程師,110k USD,,,,,,
+,2/15/2023 13:24:36,Columbia Insurance Group,"Columbia, MO",2023/02/14,Full Stack Developer,85k USD,,,10%,Junior,2.5y,"Work onsite in the first 3 months, up to two days remote after that."
+,2/17/2023 9:31:30,玉山金控,民權西路,2021,工程師,46K*12+1.5K ,滿1年才配股,,1.5~6(年資/個人績效/部們績效),7,1,特休多有加班費
+,2/28/2023 23:00:56,Synology,板橋,2022/2023,Product developer,960k NTD（12個月）,0,0,700k,New grad,0,第一年能完整拿到12個月月薪，以及70萬獎金（一季拿四分之一）
+,3/3/2023 2:49:11,Titansoft,台中,2019,Product Developer,120W NTD,,,20~30W,11,3,公司活動很多
+,3/16/2023 6:24:55,Microsoft,Atlanta,2022年初,Software Engineer II,128k USD,140k/4y,20k,~12%,61,1.5,
+,3/17/2023 1:58:57,AICS,台北,2022/12,Sowtware Engineer,1.6M,,60W分兩年發,0,L5,0,
+,3/21/2023 19:27:42,Netskope,台北信義區,2021/11,Staff Software Engineer,2.15M NTD,4000 shares分4年，每年會有refresh,200K NTD,10%,,13+,"一週兩天提供午餐，new office...
+IPO時程沒有確定，加上base比另一家低30%，所以就沒接受offer了"
+,4/15/2023 3:41:23,信義區某新創,台北,Present ,Software security engineer (RD),1.8m NTD,None,None,None,,4,
+,4/20/2023 23:16:52,台達電,台北,2023/04,資深軟體工程師,整包 120w NTD,,,,S1,2,各部門風氣、加班頻率都不同，像我的部門剛好都不用加班
+,4/24/2023 7:05:18,Torc Robotics,Canada,2023/04,SWE 3,135000 CAD,,,12%,SWE 2,2.5 year,
+,4/24/2023 9:11:43,趨勢科技,台北,2020/02,QA,980k,0,0,2個月月薪,忘記了,當時是 2.5~3y,歡迎其他 QA 一起分享技術分享資訊～
+,4/24/2023 9:19:09,金融科技公司,台北,2022/03,Senior QA,1.1m TWD,0,0,150k,Senior,4~5,Share Testing Info!
+,4/26/2023 3:02:09,新創,台北,8,SQA/SDET,850k TWD,n,n,n,junior,1,
+,5/2/2023 2:49:23,Tiktok(Bytedance),Singapore,2022-03,QA,8500 SGD * 12,268 units in 4 years,1 month,3 month,2-1,4,
+,5/12/2023 23:15:33,Binance,Remote,2023/05,QA,1.44M NTD,,0,35%以上等值的BNB,T3.1,4,拋磚引玉，希望同公司其他人可以分享
+,6/1/2023 2:53:57,Dell,台灣台北,2023,firmware engineer,985000 TW,x,x,5w TW + 看公司心情(績效 +公司營收),x,菜鳥: 大學時實習一年+兼職四個月,
+,7/1/2023 9:33:20,美商醫療集團,遠端,2023,Data Scientist ,約265萬 NTD,,,,,,
+,7/29/2023 23:45:10,US Startup,Singapore,2023,Test/QA,130K SGD (≈300W NTD),115K USD / 4 year (≈90W NTD/year),NA,35K SGD (≈80W NTD),,5,Early stage startup
+,9/4/2023 9:01:40,虛擬貨幣交易所,台北信義區,2023,Sr. QA,165w NTD,,,1m,,3,
+,9/26/2023 2:35:15,美國新創,臺北遠端,2023,Software Engineer (Lead),450w TWD,,,,,8,
+,10/17/2023 19:50:05,GUC,新竹,2019-,Senior engineer ,96000,,,,,250,
+,10/31/2023 3:44:14,DeliveryHero,Berlin,2023/09,Software Engineer,60k Euro,,,,IC1,0-1 year,relocation/visa supports
+,11/4/2023 15:15:19,資通電腦,新竹,2023,前端工程師,900K,,,,,7,
+,11/4/2023 15:18:40,緯創軟體,新竹,2023,軟體工程師,900k - 1M NTD,,,,,10,駐點台積的工作
+,11/4/2023 15:21:33,大猩猩科技,台北內湖,2023,軟體工程師,1M NTD,有股票，但不確定價值…第三年才拿的到的樣子,,年薪 10%,,7,
+,12/8/2023 9:38:36,Binance,remote,2021,Frontend,100k TWD,0,0,~5個月,T2.2 (Junior),2,"兩年後年度調薪兩次+promotion => base 130k
+薪水都是看前份工作 * 1.3+, 所以常常會有 level 比你低但薪水高你很多的同事
+缺錢再來"
+,12/29/2023 4:53:45,群聯電子,竹南,2021開始,工程師-》資深工程師,2021: 180萬台幣。 2022: 210萬台幣。 2023: 230萬台幣,,,,,2-5,"2021    2月   5日 年終100k 績效330k
+2021    7月 30日 績效190k
+2021  10月 29日 分紅 185k
+2022    1月 21日 年終170k 績效340k
+2022   4月 29日 分紅 185k
+2022   7月 29日 績效 210k 
+2022 10月 31日  分紅 200k 
+2023   1月  13日 年終 201k 績效 370k 
+2023   4月 28日 分紅 200k
+2023   7月  31日 績效 230k
+2023 10月 31日  分紅 160k 
+2024   4月 30日 分紅 160k"
+,1/7/2024 1:39:54,17LIVE,台北（混合辦公）,2021/E,QA,120w,0,0,6w,IC3,4,
+,1/27/2024 3:17:15,HubSpot,Berlin,2022/2,Software Engineer,60000 EUR -> 65000 EUR,40000 EUR (4-year vesting),5000 EUR (gross),,,0,進去兩個月後被小調底薪，WLB 不錯但薪水上限不高，新人可以考慮進來練功
+,2/5/2024 0:36:43,Google,BayArea,2023/04,F,151k USD,100k,20k,15%,L3(new grad菜雞),台灣1年,"搬家費全部折錢大概10000多塊, 2023畢業生灣區景氣已經開始差了所以只有拿到這個offer, 朋友抱怨recruiter都很唱秋不給compete. 這個景氣我只能說全憑運氣"
+,2/5/2024 0:40:24,Amazon,Seattle,2023/4,Security Engineer,150k USD,RSU 170k USD (5%-15%-40%-40%),70k + 50k,N/A,L4 (NG),0,Relocation 7k USD
+,2/7/2024 19:08:40,Tesla,Bay Area,2023/7,Software Engineer,140000,225000,0,0,P2,台灣3年 40%相關經驗,Relocation gross up 12000
+,2/13/2024 6:20:24,Chipbond,Taiwan,2022,Software Engineer,900K - 1000K,,,每季有季獎金,,6,
+,3/2/2024 21:12:47,Alamar biosciences,Bay area,2024,Sr SWE,180k USD,,30000,100k,,7,
+,3/2/2024 21:18:16,Varian Medical Systems,Bay Area,2023,SWE,160k USD,,7.5k USD,24k,,8,
+,3/13/2024 18:50:42,信義網通U,台北,2020,SWE,1.6m NTD,0,0,2000-6000 鎂，逐年減少,senior,5,偏操，薪水聽說大不如前，台商化嚴重，人事管理問題例如招募流程不定、內部不斷推行台商式的KPI評估。結論：塊陶
+,5/2/2024 9:05:49,cyberlink 訊連科技,新店,9:00～19:00 午休兩小,Engineer,年薪約 100～110 TWD,0,0,,,,
+,5/18/2024 9:45:49,緯創,高雄,2022,軟體工程師,46k x 14 NTD,每月扣3000 拿6000,0,2.5m,6,new grad,
+,5/29/2024 5:50:39,中菲電腦,內湖,2024/5,程式設計師,月薪30000 年終兩個月 tw,0,0,0,Junior ,1,版控用svn 框架struts 人資說老闆不吝嗇、沒有淘汰機制，Rd主管和藹可親，說要把員工養得白白胖胖，馬桶是電動的，可以用熱水沖屁股，裡面年輕人很多，咖啡在頂樓，心情不好可以去樓上泡個咖啡
+,5/31/2024 8:03:08,緯創軟體,新北市內湖區,2022~2024,資深軟體工程師,86萬,,,,,5,
+,6/20/2024 2:48:40,Garmin,New Taipei,2021/5,New Product Introduction Engineer,1M TWD,,無,15~20%底薪,,3+,
+,6/25/2024 23:59:08,仁寶電腦,內湖,2024,資料工程師,57K * 15 NTD,0,0,底薪 * 3m,工A,1.8,
+,8/11/2024 8:58:12,美國 B2B 電商,台北市信義區 (full remote),2024,Product Manager,168w NTD,,,最少 8% 月薪，剩下的部分是主管呈報的激勵獎金，另外也有領過表現優異獎金 6w ,Individual Contributor 3,4,
+,8/25/2024 8:13:10,網訊科技,台北市信義區,2022-2023,Senior Frontend Engineer,1m TWD,-,-,一個月,-,7,-
+,9/2/2024 20:49:02,yahoo,remote,2024/07,Data analyst manager,2100k NTD,,,31.5k NTD,L4,,
+,10/12/2024 8:17:25,亦思科技,竹北,2024/6,軟體工程師,53000 TWD,,,,派遣,,談的薪資跟實際發的薪資不符
+,5/16/2025 0:14:00,Openfind,台北北投,2024/12,軟體工程師,672000,沒有,無,保障2個月年終,,4,"如果想要拿到多點的年終, 記得要把研發副總的大腿抱好....."
+,5/22/2025 1:32:48,紅門互動,台北,2025/05,-,741k TWD,,,,,7-8,
+,7/20/2025 21:02:45,ShopBack,Taiwan,2024,Sr. Researcher,180W TWD / Year,NA,NA,NA,Sr.,4,
+,3/12/2026 19:43:51,裕順資訊,台北市南港區(松山車站旁),2026/1,QA Automation Engineer,1.54M TWD (14 months),,,看績效，無固定保障數字,,4.5,"博弈業小公司，近年發展蠻快速的樣子，前陣子積極擴大徵才中；
+Pay 在博弈業也算開得不錯的了，HR 和 Tech lead 給人的感覺也都蠻好，風氣蠻開放的感覺；
+不過收到口頭 Offer 後過兩週就說老闆決定砍 headcount 所以不錄取了... 
+只要老闆一句話應該就能決定公司的一切，想快速累積資產且願意承擔風險的人再考慮"
